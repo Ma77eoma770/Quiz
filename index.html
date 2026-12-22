@@ -4,46 +4,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz App - Google Forms Style</title>
-    
+    <meta name="description" content="Piattaforma interattiva per esercitarsi con quiz universitari a risposta multipla per capitoli, simulazioni d'esame e Strategia d'Impresa.">
+    <title>Quiz App — Studio e Simulazioni</title>
+
     <!-- Google Fonts: Inter per il testo, Montserrat per i titoli -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
     <style>
         :root {
             --primary-color: #673ab7; /* Google Forms Purple */
-            --primary-hover: #512da8;
-            --primary-light: #f2eefb;
+            --primary-hover: #5630a0;
+            --primary-soft: #7e57c2;
+            --primary-light: #f3effc;
+            --primary-ring: rgba(103, 58, 183, 0.16);
             --background-color: #f0ebf8;
             --card-background: #ffffff;
+            --surface-subtle: #f8f7fb;
             --text-color: #202124;
-            --text-secondary: #5f6368;
-            --border-color: #dadce0;
-            --shadow-color: rgba(60, 64, 67, 0.15);
+            --text-secondary: #565a60;
+            --border-color: #e2e0ea;
+            --border-strong: #cfccd9;
+            --shadow-sm: 0 1px 2px rgba(32, 33, 36, 0.05), 0 1px 3px rgba(103, 58, 183, 0.04);
+            --shadow-md: 0 4px 14px rgba(32, 33, 36, 0.07), 0 1px 3px rgba(103, 58, 183, 0.05);
+            --shadow-lg: 0 10px 26px rgba(103, 58, 183, 0.12), 0 2px 6px rgba(32, 33, 36, 0.05);
             --correct-color: #137333;
-            --correct-bg: #e6f4ea;
-            --correct-border: #c3e6cb;
-            --incorrect-color: #c5221f;
-            --incorrect-bg: #fce8e6;
-            --incorrect-border: #f5c6cb;
-            --accent-green: #28a745;
-            --accent-green-hover: #218838;
+            --correct-bg: #e8f5ec;
+            --correct-border: #a8dab5;
+            --incorrect-color: #b3261e;
+            --incorrect-bg: #fceceb;
+            --incorrect-border: #f2b8b5;
+            --warning-color: #b06000;
+            --accent-green: #1e8e3e;
+            --accent-green-hover: #187a34;
+            --radius-card: 12px;
+            --radius-inner: 10px;
+            --radius-btn: 8px;
+            --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
         }
 
-        * {
+        *, *::before, *::after {
             box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
             font-family: "Inter", sans-serif;
             margin: 0;
-            padding: 20px 10px;
+            padding: 28px 16px 48px;
             background-color: var(--background-color);
+            background-image:
+                radial-gradient(circle at 12% 0%, rgba(126, 87, 194, 0.11) 0%, transparent 44%),
+                radial-gradient(circle at 88% 12%, rgba(103, 58, 183, 0.07) 0%, transparent 38%);
+            background-attachment: fixed;
             color: var(--text-color);
             display: flex;
             flex-direction: column;
             align-items: center;
             min-height: 100vh;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
         }
 
         .container {
@@ -54,41 +80,65 @@
             gap: 16px;
         }
 
+        /* Accessibilità: focus ring coerente */
+        button:focus-visible,
+        input:focus-visible,
+        .dataset-card:focus-visible {
+            outline: none;
+            box-shadow: 0 0 0 3px var(--primary-ring);
+        }
+
         /* Card base in stile Google Forms */
         .section-card {
             background-color: var(--card-background);
             border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 24px;
+            border-radius: var(--radius-card);
+            padding: 24px 26px;
             position: relative;
-            box-shadow: 0 1px 2px 0 rgba(60,64,67,0.1), 0 2px 6px 2px rgba(60,64,67,0.05);
-            transition: box-shadow 0.3s ease;
+            box-shadow: var(--shadow-sm);
+            transition: box-shadow 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
         }
 
         /* Card del titolo principale con decorazione viola in alto */
         .title-card {
             overflow: hidden;
-            border-top: 10px solid var(--primary-color);
+            padding-top: 28px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .title-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #5e35b1 0%, #673ab7 52%, #8e5ce6 100%);
         }
 
         .title-card h1 {
             font-family: "Montserrat", sans-serif;
-            font-size: 2.2rem;
+            font-size: 2.05rem;
             font-weight: 700;
-            margin: 0 0 10px 0;
+            letter-spacing: -0.025em;
+            line-height: 1.18;
+            margin: 0 0 8px 0;
             color: var(--text-color);
         }
 
         .title-card p.subtitle {
-            font-size: 1rem;
+            font-size: 0.96rem;
+            line-height: 1.55;
             color: var(--text-secondary);
             margin: 0;
+            max-width: 62ch;
         }
 
         h2 {
             font-family: "Montserrat", sans-serif;
-            font-size: 1.4rem;
-            font-weight: 600;
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: -0.015em;
             margin-top: 0;
             margin-bottom: 16px;
             color: var(--text-color);
@@ -104,60 +154,137 @@
 
         .filter-btn {
             font-family: "Inter", sans-serif;
-            background-color: transparent;
+            background-color: var(--surface-subtle);
             border: 1px solid var(--border-color);
             color: var(--text-secondary);
-            padding: 10px 20px;
-            border-radius: 20px;
-            font-size: 0.95rem;
+            padding: 9px 16px;
+            border-radius: 999px;
+            font-size: 0.9rem;
             font-weight: 600;
+            line-height: 1.2;
             cursor: pointer;
-            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            transition: background-color 0.2s var(--ease-out),
+                        border-color 0.2s var(--ease-out),
+                        color 0.2s var(--ease-out),
+                        transform 0.15s var(--ease-out),
+                        box-shadow 0.2s var(--ease-out);
+        }
+
+        .filter-btn svg {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+            opacity: 0.85;
         }
 
         .filter-btn:hover {
-            background-color: #f1f3f4;
+            background-color: #f0edf7;
+            border-color: var(--border-strong);
             color: var(--text-color);
+        }
+
+        .filter-btn:active {
+            transform: scale(0.98);
         }
 
         .filter-btn.active {
             background-color: var(--primary-light);
             border-color: var(--primary-color);
             color: var(--primary-color);
+            box-shadow: 0 1px 4px rgba(103, 58, 183, 0.12);
+        }
+
+        .filter-btn.active svg {
+            opacity: 1;
         }
 
         /* Barra di ricerca */
         .search-container {
             position: relative;
-            margin-bottom: 20px;
+            margin-bottom: 16px;
             width: 100%;
         }
 
         .search-container input {
             width: 100%;
-            padding: 12px 16px 12px 42px;
-            font-size: 0.95rem;
+            padding: 11px 40px 11px 42px;
+            font-size: 0.94rem;
             font-family: "Inter", sans-serif;
+            color: var(--text-color);
+            background-color: var(--surface-subtle);
             border: 1px solid var(--border-color);
-            border-radius: 24px;
+            border-radius: 999px;
             outline: none;
-            transition: all 0.2s ease;
-            box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+            transition: border-color 0.2s var(--ease-out),
+                        background-color 0.2s var(--ease-out),
+                        box-shadow 0.2s var(--ease-out);
+        }
+
+        .search-container input::placeholder {
+            color: #7a7e86;
+        }
+
+        .search-container input:hover {
+            border-color: var(--border-strong);
         }
 
         .search-container input:focus {
+            background-color: var(--card-background);
             border-color: var(--primary-color);
-            box-shadow: 0 0 0 3px rgba(103, 58, 183, 0.15);
+            box-shadow: 0 0 0 3px var(--primary-ring);
         }
 
         .search-container .search-icon {
             position: absolute;
-            left: 16px;
+            left: 15px;
             top: 50%;
             transform: translateY(-50%);
-            color: var(--text-secondary);
+            color: #70747d;
             pointer-events: none;
-            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .search-container .search-icon svg {
+            width: 17px;
+            height: 17px;
+        }
+
+        .search-clear-btn {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 26px;
+            height: 26px;
+            border: none;
+            border-radius: 50%;
+            background: transparent;
+            color: var(--text-secondary);
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .search-clear-btn.visible {
+            display: flex;
+        }
+
+        .search-clear-btn:hover {
+            background-color: #ebe8f2;
+            color: var(--text-color);
+        }
+
+        .search-clear-btn svg {
+            width: 15px;
+            height: 15px;
         }
 
         /* Griglia delle tessere (Dataset Cards) */
@@ -165,104 +292,158 @@
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
             gap: 12px;
-            max-height: 380px;
+            max-height: 360px;
             overflow-y: auto;
-            padding: 4px;
-            border: 1px solid transparent;
+            padding: 4px 6px 6px 4px;
+            scrollbar-width: thin;
+            scrollbar-color: #c8c3d8 transparent;
         }
 
-        /* Personalizzazione barra di scorrimento */
+        /* Personalizzazione barra di scorrimento WebKit */
         .dataset-grid::-webkit-scrollbar {
-            width: 8px;
+            width: 7px;
         }
         .dataset-grid::-webkit-scrollbar-track {
-            background: #f1f1f1;
-            border-radius: 4px;
+            background: transparent;
         }
         .dataset-grid::-webkit-scrollbar-thumb {
-            background: #c1c1c1;
-            border-radius: 4px;
+            background: #c8c3d8;
+            border-radius: 999px;
         }
         .dataset-grid::-webkit-scrollbar-thumb:hover {
-            background: #a8a8a8;
+            background: #aba4c4;
         }
 
         .dataset-card {
             background-color: var(--card-background);
             border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 16px;
+            border-radius: var(--radius-inner);
+            padding: 15px 16px;
             cursor: pointer;
-            transition: all 0.2s ease;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             gap: 12px;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            box-shadow: 0 1px 2px rgba(32, 33, 36, 0.03);
+            transition: border-color 0.2s var(--ease-out),
+                        background-color 0.2s var(--ease-out),
+                        transform 0.2s var(--ease-out),
+                        box-shadow 0.2s var(--ease-out);
+            position: relative;
         }
 
         .dataset-card:hover {
-            border-color: var(--primary-color);
+            border-color: var(--primary-soft);
             transform: translateY(-2px);
-            box-shadow: 0 4px 10px rgba(103, 58, 183, 0.1);
+            box-shadow: 0 6px 14px rgba(103, 58, 183, 0.1);
+        }
+
+        .dataset-card:active {
+            transform: translateY(0);
         }
 
         .dataset-card.selected {
             background-color: var(--primary-light);
             border-color: var(--primary-color);
-            box-shadow: 0 4px 12px rgba(103, 58, 183, 0.15);
+            box-shadow: 0 0 0 1px var(--primary-color), 0 4px 12px rgba(103, 58, 183, 0.12);
         }
 
         .dataset-card-header {
             display: flex;
             justify-content: space-between;
-            align-items: flex-start;
+            align-items: center;
+            gap: 8px;
         }
 
         .category-tag {
-            font-size: 0.75rem;
-            font-weight: 600;
+            font-size: 0.7rem;
+            font-weight: 700;
             text-transform: uppercase;
-            padding: 3px 8px;
-            border-radius: 12px;
-            letter-spacing: 0.5px;
+            padding: 3px 9px;
+            border-radius: 999px;
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
         }
 
-        .tag-capitoli { background-color: #fce8e6; color: #c5221f; }
-        .tag-simulazione { background-color: #e8f0fe; color: #1a73e8; }
+        .tag-capitoli {
+            background-color: #fce8e6;
+            color: #b3261e;
+            border: 1px solid rgba(179, 38, 30, 0.14);
+        }
+        .tag-simulazione {
+            background-color: #e8f0fe;
+            color: #1967d2;
+            border: 1px solid rgba(25, 103, 210, 0.14);
+        }
+        .tag-strategia {
+            background-color: #e0f2f1;
+            color: #00695c;
+            border: 1px solid rgba(0, 105, 92, 0.16);
+        }
 
         .dataset-title {
-            font-size: 0.95rem;
+            font-size: 0.94rem;
             font-weight: 600;
             margin: 0;
             color: var(--text-color);
-            line-height: 1.3;
+            line-height: 1.35;
         }
 
         .dataset-info {
-            font-size: 0.8rem;
+            font-size: 0.78rem;
+            font-weight: 500;
             color: var(--text-secondary);
-            display: flex;
+            display: inline-flex;
             align-items: center;
             gap: 4px;
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .dataset-info svg {
+            width: 13px;
+            height: 13px;
+            opacity: 0.75;
+        }
+
+        .empty-state {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 28px 16px;
+            color: var(--text-secondary);
+            font-size: 0.93rem;
+            background-color: var(--surface-subtle);
+            border: 1px dashed var(--border-strong);
+            border-radius: var(--radius-inner);
         }
 
         /* Configurazione ed elementi di controllo */
         .config-card {
-            border-left: 5px solid var(--primary-color);
+            overflow: hidden;
             display: flex;
             flex-direction: column;
             gap: 16px;
+        }
+
+        .config-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            width: 5px;
+            background: linear-gradient(180deg, var(--primary-color), var(--primary-soft));
         }
 
         /* Sezione Impostazioni / Toggles */
         .settings-container {
             display: flex;
             flex-direction: column;
-            gap: 12px;
-            padding: 16px;
-            background-color: #f8f9fa;
-            border-radius: 8px;
+            padding: 4px 16px;
+            background-color: var(--surface-subtle);
+            border-radius: var(--radius-inner);
             border: 1px solid var(--border-color);
         }
 
@@ -271,6 +452,12 @@
             align-items: center;
             justify-content: space-between;
             gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(60, 64, 67, 0.08);
+        }
+
+        .setting-row:last-child {
+            border-bottom: none;
         }
 
         .setting-label {
@@ -280,7 +467,7 @@
         }
 
         .setting-title {
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             font-weight: 600;
             color: var(--text-color);
         }
@@ -288,6 +475,7 @@
         .setting-description {
             font-size: 0.8rem;
             color: var(--text-secondary);
+            line-height: 1.35;
         }
 
         /* Toggle Switch */
@@ -303,118 +491,281 @@
             opacity: 0;
             width: 0;
             height: 0;
+            position: absolute;
         }
 
         .toggle-slider {
             position: absolute;
             cursor: pointer;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-color: #dadce0;
-            transition: .2s ease-in-out;
-            border-radius: 24px;
+            inset: 0;
+            background-color: #d2d0dc;
+            transition: background-color 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
+            border-radius: 999px;
         }
 
-        .toggle-slider:before {
+        .toggle-slider::before {
             position: absolute;
             content: "";
             height: 18px;
             width: 18px;
             left: 3px;
             bottom: 3px;
-            background-color: white;
-            transition: .2s ease-in-out;
+            background-color: #ffffff;
+            transition: transform 0.22s var(--ease-out);
             border-radius: 50%;
-            box-shadow: 0 1px 3px rgba(60,64,67,0.3);
+            box-shadow: 0 1px 3px rgba(32, 33, 36, 0.28);
         }
 
-        input:checked + .toggle-slider {
+        .switch:hover .toggle-slider {
+            background-color: #c2bfd0;
+        }
+
+        .switch input:checked + .toggle-slider {
             background-color: var(--primary-color);
         }
 
-        input:checked + .toggle-slider:before {
+        .switch:hover input:checked + .toggle-slider {
+            background-color: var(--primary-hover);
+        }
+
+        .switch input:checked + .toggle-slider::before {
             transform: translateX(20px);
         }
 
-        /* Disabilita hover e cambia cursore quando l'input è disabilitato (post-submit o instant feedback) */
-        .option-label:has(input:disabled) {
-            cursor: default;
-            pointer-events: none;
+        .switch input:focus-visible + .toggle-slider {
+            box-shadow: 0 0 0 3px var(--primary-ring);
         }
 
         .selected-dataset-info {
             display: flex;
             align-items: center;
-            gap: 8px;
-            margin-bottom: 8px;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 0;
         }
 
         .selected-dataset-info h3 {
-            font-size: 1.1rem;
+            font-family: "Montserrat", sans-serif;
+            font-size: 1.08rem;
             font-weight: 700;
+            letter-spacing: -0.01em;
             margin: 0;
+            color: var(--text-color);
         }
 
         .slider-wrapper {
             display: flex;
             flex-direction: column;
-            gap: 8px;
+            gap: 10px;
         }
 
         .slider-label-container {
             display: flex;
             justify-content: space-between;
+            align-items: center;
             font-size: 0.9rem;
-            font-weight: 500;
+            font-weight: 600;
+            color: var(--text-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .slider-max-pill {
+            font-size: 0.78rem;
+            font-weight: 600;
             color: var(--text-secondary);
+            background-color: var(--surface-subtle);
+            border: 1px solid var(--border-color);
+            padding: 2px 9px;
+            border-radius: 999px;
         }
 
         .slider-container input[type="range"] {
             width: 100%;
             height: 6px;
-            background: #ddd;
-            border-radius: 3px;
+            border-radius: 999px;
             outline: none;
             -webkit-appearance: none;
+            appearance: none;
             cursor: pointer;
-            accent-color: var(--primary-color);
+            background: linear-gradient(
+                to right,
+                var(--primary-color) 0%,
+                var(--primary-color) var(--slider-pct, 20%),
+                #dfdbe9 var(--slider-pct, 20%),
+                #dfdbe9 100%
+            );
+            transition: opacity 0.2s ease;
+        }
+
+        .slider-container input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            border: 2.5px solid #ffffff;
+            box-shadow: 0 1px 4px rgba(32, 33, 36, 0.28);
+            cursor: pointer;
+            transition: transform 0.15s var(--ease-out), box-shadow 0.15s var(--ease-out);
+        }
+
+        .slider-container input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.12);
+            box-shadow: 0 0 0 5px var(--primary-ring), 0 2px 6px rgba(32, 33, 36, 0.22);
+        }
+
+        .slider-container input[type="range"]::-moz-range-thumb {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            border: 2.5px solid #ffffff;
+            box-shadow: 0 1px 4px rgba(32, 33, 36, 0.28);
+            cursor: pointer;
+            transition: transform 0.15s var(--ease-out), box-shadow 0.15s var(--ease-out);
+        }
+
+        .slider-container input[type="range"]::-moz-range-thumb:hover {
+            transform: scale(1.12);
+            box-shadow: 0 0 0 5px var(--primary-ring), 0 2px 6px rgba(32, 33, 36, 0.22);
         }
 
         .complete-mode-info {
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             color: var(--text-secondary);
-            background-color: #f8f9fa;
-            padding: 12px 16px;
-            border-radius: 6px;
-            border: 1px solid var(--border-color);
+            background-color: var(--primary-light);
+            padding: 12px 15px;
+            border-radius: var(--radius-inner);
+            border: 1px solid rgba(103, 58, 183, 0.18);
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 10px;
+            line-height: 1.4;
+        }
+
+        .complete-mode-info svg {
+            width: 18px;
+            height: 18px;
+            color: var(--primary-color);
+            flex-shrink: 0;
         }
 
         /* Singola card domanda nel quiz */
         .question-card {
             background-color: var(--card-background);
             border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 24px;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
-            transition: all 0.2s ease;
+            border-radius: var(--radius-card);
+            padding: 22px 24px 24px;
+            box-shadow: var(--shadow-sm);
+            transition: box-shadow 0.22s var(--ease-out), border-color 0.22s var(--ease-out);
             position: relative;
+            overflow: hidden;
+        }
+
+        .question-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            width: 4px;
+            background-color: var(--primary-color);
+            opacity: 0;
+            transform: scaleY(0.5);
+            transition: opacity 0.22s var(--ease-out), transform 0.22s var(--ease-out);
         }
 
         .question-card:focus-within {
-            border-left: 5px solid var(--primary-color);
-            padding-left: 19px; /* Mantiene allineamento complessivo compensando i 5px del bordo */
+            box-shadow: var(--shadow-md);
+            border-color: #d6cfe8;
+        }
+
+        .question-card:focus-within::before {
+            opacity: 1;
+            transform: scaleY(1);
+        }
+
+        .question-card.state-correct {
+            border-color: var(--correct-border);
+        }
+
+        .question-card.state-incorrect {
+            border-color: var(--incorrect-border);
+        }
+
+        .question-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        .question-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .question-number {
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-secondary);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .question-hint {
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background-color: #e0f2f1;
+            color: #00695c;
+            border: 1px solid rgba(0, 105, 92, 0.16);
+        }
+
+        .question-status {
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 2px 9px;
+            border-radius: 999px;
+            letter-spacing: 0.02em;
+            display: none;
+        }
+
+        .question-status.correct {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background-color: var(--correct-bg);
+            color: var(--correct-color);
+        }
+
+        .question-status.incorrect {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background-color: var(--incorrect-bg);
+            color: var(--incorrect-color);
+        }
+
+        .question-status.unanswered {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background-color: #fef3e0;
+            color: var(--warning-color);
         }
 
         .question-text {
-            font-size: 1.05rem;
+            font-size: 1.02rem;
             font-weight: 500;
-            line-height: 1.4;
-            margin-bottom: 18px;
+            line-height: 1.5;
+            margin-bottom: 16px;
             color: var(--text-color);
         }
 
@@ -422,31 +773,56 @@
         .options-list {
             display: flex;
             flex-direction: column;
-            gap: 10px;
+            gap: 9px;
         }
 
         .option-label {
             display: flex;
             align-items: center;
             gap: 12px;
-            padding: 12px 16px;
+            padding: 12px 15px;
             border: 1px solid var(--border-color);
-            border-radius: 6px;
+            border-radius: var(--radius-inner);
             cursor: pointer;
-            font-size: 0.95rem;
-            line-height: 1.3;
-            transition: all 0.15s ease;
+            font-size: 0.94rem;
+            line-height: 1.4;
+            color: var(--text-color);
+            background-color: var(--card-background);
+            transition: background-color 0.16s var(--ease-out),
+                        border-color 0.16s var(--ease-out),
+                        color 0.16s var(--ease-out),
+                        box-shadow 0.16s var(--ease-out);
             position: relative;
         }
 
         .option-label:hover {
-            background-color: #f8f9fa;
-            border-color: #c1c1c1;
+            background-color: var(--surface-subtle);
+            border-color: var(--border-strong);
         }
 
         .option-label.selected {
             background-color: var(--primary-light);
             border-color: var(--primary-color);
+            box-shadow: 0 0 0 1px rgba(103, 58, 183, 0.25);
+        }
+
+        /* Disabilita hover e cambia cursore quando l'input è disabilitato */
+        .option-label:has(input:disabled) {
+            cursor: default;
+            pointer-events: none;
+        }
+
+        .option-text {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .option-feedback-icon {
+            display: none;
+            flex-shrink: 0;
+            width: 18px;
+            height: 18px;
+            margin-left: auto;
         }
 
         /* Radio button personalizzati */
@@ -455,7 +831,7 @@
             -webkit-appearance: none;
             width: 20px;
             height: 20px;
-            border: 2px solid var(--text-secondary);
+            border: 2px solid #7a7e86;
             border-radius: 50%;
             outline: none;
             cursor: pointer;
@@ -463,7 +839,13 @@
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
-            transition: all 0.15s ease;
+            background-color: #ffffff;
+            margin: 0;
+            transition: border-color 0.16s var(--ease-out), box-shadow 0.16s var(--ease-out);
+        }
+
+        .option-label:hover input[type="radio"] {
+            border-color: var(--primary-soft);
         }
 
         .option-label input[type="radio"]:checked {
@@ -477,18 +859,19 @@
             border-radius: 50%;
             background-color: var(--primary-color);
             transform: scale(0);
-            transition: transform 0.15s ease;
+            transition: transform 0.18s var(--ease-out);
         }
 
         .option-label input[type="radio"]:checked::before {
             transform: scale(1);
         }
 
-        /* Stili per la visualizzazione delle risposte corrette ed errate post-submit */
+        /* Stili per la visualizzazione delle risposte corrette ed errate */
         .option-label.correct {
             background-color: var(--correct-bg) !important;
             border-color: var(--correct-border) !important;
             color: var(--correct-color) !important;
+            font-weight: 500;
         }
 
         .option-label.correct input[type="radio"] {
@@ -497,11 +880,16 @@
         .option-label.correct input[type="radio"]::before {
             background-color: var(--correct-color) !important;
         }
+        .option-label.correct .option-feedback-icon.check {
+            display: block;
+            color: var(--correct-color);
+        }
 
         .option-label.incorrect {
             background-color: var(--incorrect-bg) !important;
             border-color: var(--incorrect-border) !important;
             color: var(--incorrect-color) !important;
+            font-weight: 500;
         }
 
         .option-label.incorrect input[type="radio"] {
@@ -510,100 +898,302 @@
         .option-label.incorrect input[type="radio"]::before {
             background-color: var(--incorrect-color) !important;
         }
+        .option-label.incorrect .option-feedback-icon.cross {
+            display: block;
+            color: var(--incorrect-color);
+        }
 
-        /* Pulsanti d'azione */
+        /* Pulsante click-to-reveal per domande a risposta diretta (ripasso attivo) */
+        .direct-reveal-btn {
+            font-family: "Inter", sans-serif;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 13px 16px;
+            border: 1.5px dashed rgba(0, 105, 92, 0.38);
+            border-radius: var(--radius-inner);
+            background-color: #f4faf9;
+            color: #00695c;
+            font-size: 0.94rem;
+            font-weight: 600;
+            line-height: 1.4;
+            text-align: left;
+            cursor: pointer;
+            transition: background-color 0.2s var(--ease-out),
+                        border-color 0.2s var(--ease-out),
+                        color 0.2s var(--ease-out),
+                        box-shadow 0.2s var(--ease-out);
+        }
+
+        .direct-reveal-btn:hover {
+            background-color: #e6f4f1;
+            border-color: #00695c;
+        }
+
+        .direct-reveal-btn:active {
+            transform: scale(0.99);
+        }
+
+        .direct-reveal-btn .reveal-content {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            flex: 1;
+            min-width: 0;
+        }
+
+        .direct-reveal-btn .reveal-content svg {
+            width: 17px;
+            height: 17px;
+            flex-shrink: 0;
+        }
+
+        .direct-reveal-btn .reveal-meta {
+            font-size: 0.74rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            opacity: 0.75;
+            white-space: nowrap;
+        }
+
+        .direct-reveal-btn.revealed {
+            border-style: solid;
+            border-color: var(--correct-border);
+            background-color: var(--correct-bg);
+            color: var(--correct-color);
+            font-weight: 500;
+        }
+
+        .direct-reveal-btn.revealed:hover {
+            background-color: #dcf0e3;
+            border-color: #81c995;
+        }
+
+        /* Pulsanti d'azione & indicatore di avanzamento */
         .action-bar {
             display: flex;
-            gap: 12px;
-            margin-top: 12px;
-            justify-content: flex-end;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            margin-top: 4px;
+            padding: 4px 2px;
+            flex-wrap: wrap;
+        }
+
+        .progress-summary {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .progress-track {
+            width: 110px;
+            height: 6px;
+            border-radius: 999px;
+            background-color: #dcd7e8;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--primary-color), var(--primary-soft));
+            transition: width 0.25s var(--ease-out);
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            margin-left: auto;
         }
 
         button.btn {
             font-family: "Inter", sans-serif;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             font-weight: 600;
-            padding: 10px 24px;
+            padding: 11px 22px;
             border: none;
-            border-radius: 4px;
+            border-radius: var(--radius-btn);
             cursor: pointer;
-            transition: all 0.2s ease;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            transition: background-color 0.2s var(--ease-out),
+                        transform 0.14s var(--ease-out),
+                        box-shadow 0.2s var(--ease-out),
+                        opacity 0.2s ease;
+            box-shadow: 0 2px 4px rgba(32, 33, 36, 0.12);
         }
 
-        button.btn:active {
-            transform: scale(0.98);
+        button.btn svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        button.btn:hover:not(:disabled) {
+            transform: translateY(-1px);
+        }
+
+        button.btn:active:not(:disabled) {
+            transform: translateY(0) scale(0.98);
         }
 
         button.btn:disabled {
-            background-color: #ccc !important;
-            color: #666 !important;
+            background-color: #d6d4de !important;
+            color: #6c6f77 !important;
             cursor: not-allowed;
             box-shadow: none;
+            transform: none;
         }
 
         .btn-primary {
             background-color: var(--primary-color);
-            color: white;
+            color: #ffffff;
         }
 
         .btn-primary:hover:not(:disabled) {
             background-color: var(--primary-hover);
-            box-shadow: 0 4px 8px rgba(103, 58, 183, 0.2);
+            box-shadow: 0 6px 14px rgba(103, 58, 183, 0.28);
         }
 
         .btn-secondary {
             background-color: var(--accent-green);
-            color: white;
+            color: #ffffff;
         }
 
         .btn-secondary:hover:not(:disabled) {
             background-color: var(--accent-green-hover);
-            box-shadow: 0 4px 8px rgba(40, 167, 69, 0.2);
+            box-shadow: 0 6px 14px rgba(30, 142, 62, 0.26);
         }
 
         /* Card dei Risultati */
         .score-card {
             text-align: center;
-            border-top: 8px solid var(--primary-color);
+            overflow: hidden;
+            padding: 30px 26px;
+            box-shadow: var(--shadow-lg);
+            animation: fadeSlideIn 0.35s var(--ease-out) both;
+        }
+
+        .score-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 7px;
+            background: var(--score-accent, var(--primary-color));
         }
 
         .score-card h2 {
-            font-size: 1.8rem;
-            margin-bottom: 8px;
+            font-size: 1.65rem;
+            margin-bottom: 6px;
+        }
+
+        .score-card p.score-subtitle {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin: 0;
         }
 
         .score-circle {
-            width: 120px;
-            height: 120px;
+            width: 132px;
+            height: 132px;
             border-radius: 50%;
-            border: 6px solid var(--primary-color);
+            background:
+                radial-gradient(closest-side, #ffffff 82%, transparent 83% 100%),
+                conic-gradient(var(--score-accent, var(--primary-color)) var(--score-deg, 0deg), #e8e5f1 0deg);
             display: inline-flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            margin: 16px 0;
+            margin: 20px 0 8px;
+            box-shadow: 0 4px 16px rgba(32, 33, 36, 0.08);
+            font-variant-numeric: tabular-nums;
         }
 
         .score-val {
-            font-size: 2rem;
+            font-family: "Montserrat", sans-serif;
+            font-size: 1.85rem;
             font-weight: 700;
-            color: var(--primary-color);
+            line-height: 1.1;
+            color: var(--score-accent, var(--primary-color));
         }
 
         .score-pct {
             font-size: 0.9rem;
+            font-weight: 600;
             color: var(--text-secondary);
+            margin-top: 2px;
         }
 
         .score-card img.reaction-gif {
             display: block;
             margin: 20px auto 0 auto;
-            max-width: 180px;
+            max-width: 185px;
             width: 100%;
             height: auto;
-            border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            border-radius: var(--radius-inner);
+            box-shadow: 0 6px 18px rgba(32, 33, 36, 0.14);
+        }
+
+        /* Stato caricamento & errore inline */
+        .loading-card {
+            text-align: center;
+            padding: 36px 24px;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .spinner {
+            width: 28px;
+            height: 28px;
+            border: 3px solid #e4dfef;
+            border-top-color: var(--primary-color);
+            border-radius: 50%;
+            animation: spin 0.75s linear infinite;
+        }
+
+        .error-card {
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .error-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            width: 5px;
+            background-color: var(--incorrect-color);
+        }
+
+        .error-card h3 {
+            font-family: "Montserrat", sans-serif;
+            color: var(--incorrect-color);
+            margin: 0 0 8px;
+            font-size: 1.12rem;
+        }
+
+        .error-card p {
+            color: var(--text-secondary);
+            margin: 0 0 16px;
+            font-size: 0.92rem;
+            line-height: 1.5;
         }
 
         /* Layout del Quiz Container */
@@ -615,42 +1205,152 @@
 
         /* Stili per LaTeX MathJax */
         .mjx-chtml {
-            font-size: 1.1rem !important;
+            font-size: 1.08rem !important;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            body {
+                padding: 16px 12px 36px;
+            }
+
+            .section-card,
+            .question-card {
+                padding: 20px 18px;
+            }
+
+            .title-card {
+                padding-top: 24px;
+            }
+
+            .title-card h1 {
+                font-size: 1.65rem;
+            }
+
+            .filter-btn {
+                padding: 8px 13px;
+                font-size: 0.85rem;
+            }
+
+            .dataset-grid {
+                grid-template-columns: 1fr;
+                max-height: 310px;
+            }
+
+            .setting-row {
+                gap: 12px;
+            }
+
+            .action-bar {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+            }
+
+            .progress-summary {
+                justify-content: space-between;
+            }
+
+            .progress-track {
+                flex: 1;
+                width: auto;
+            }
+
+            .action-buttons {
+                margin-left: 0;
+                width: 100%;
+            }
+
+            .action-buttons button.btn {
+                flex: 1;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
         }
     </style>
 </head>
 
 <body>
-    <div class="container">
+    <main class="container">
         <!-- 1. Title Card -->
-        <div class="section-card title-card">
+        <header class="section-card title-card">
             <h1>Interactive Quiz App</h1>
-            <p class="subtitle">Mettiti alla prova con i test di studio. Scegli tra lo studio completo per capitoli o una simulazione d'esame con domande personalizzate.</p>
-        </div>
+            <p class="subtitle">Mettiti alla prova con i test di studio. Scegli tra lo studio completo per capitoli, la sezione dedicata a Strategia d'Impresa o una simulazione d'esame personalizzata.</p>
+        </header>
 
         <!-- 2. Dataset Selection Card -->
-        <div class="section-card selection-card">
+        <section class="section-card selection-card" aria-label="Selezione del quiz">
             <h2>Scegli la modalità</h2>
-            
-            <div class="filter-tabs">
-                <button id="tab-capitoli" class="filter-btn active" onclick="filterCategory('capitoli')">📖 Studio per Capitolo</button>
-                <button id="tab-simulazione" class="filter-btn" onclick="filterCategory('simulazione')">⚡ Simulazione & Test Generali</button>
+
+            <div class="filter-tabs" role="tablist" aria-label="Categorie di quiz">
+                <button id="tab-capitoli" class="filter-btn active" role="tab" aria-selected="true" onclick="filterCategory('capitoli')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                    </svg>
+                    <span>Studio per Capitolo</span>
+                </button>
+                <button id="tab-simulazione" class="filter-btn" role="tab" aria-selected="false" onclick="filterCategory('simulazione')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                    <span>Simulazione &amp; Test Generali</span>
+                </button>
+                <button id="tab-strategia" class="filter-btn" role="tab" aria-selected="false" onclick="filterCategory('strategia')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 3v18h18"/>
+                        <path d="m19 9-5 5-4-4-3 3"/>
+                    </svg>
+                    <span>Strategia d'Impresa</span>
+                </button>
             </div>
-            
+
             <div class="search-container">
-                <span class="search-icon">🔍</span>
-                <input type="text" id="dataset-search" placeholder="Cerca capitolo o materia..." oninput="filterSearch()">
+                <span class="search-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                </span>
+                <input type="text" id="dataset-search" placeholder="Cerca capitolo o materia..." oninput="filterSearch()" aria-label="Cerca capitolo o materia">
+                <button type="button" id="search-clear" class="search-clear-btn" onclick="clearSearch()" aria-label="Pulisci ricerca">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"/>
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                    </svg>
+                </button>
             </div>
-            
+
             <div id="dataset-grid" class="dataset-grid">
                 <!-- Generato Dinamicamente -->
             </div>
-        </div>
+        </section>
 
         <!-- 3. Configuration & Controller Card -->
-        <div class="section-card config-card" id="config-card">
+        <section class="section-card config-card" id="config-card" aria-label="Configurazione del quiz">
             <div class="selected-dataset-info">
-                <span id="selected-badge" class="category-tag tag-capitoli">Capitoli</span>
+                <span id="selected-badge" class="category-tag tag-capitoli">Capitolo</span>
                 <h3 id="selected-title">Caricamento in corso...</h3>
             </div>
 
@@ -661,7 +1361,7 @@
                         <span class="setting-title">Mischia domande</span>
                         <span class="setting-description">Mescola l'ordine delle domande del quiz</span>
                     </div>
-                    <label class="switch">
+                    <label class="switch" aria-label="Mischia domande">
                         <input type="checkbox" id="toggle-shuffle-questions" onchange="saveSettings()">
                         <span class="toggle-slider"></span>
                     </label>
@@ -671,7 +1371,7 @@
                         <span class="setting-title">Mischia risposte</span>
                         <span class="setting-description">Mescola l'ordine delle risposte di ogni domanda</span>
                     </div>
-                    <label class="switch">
+                    <label class="switch" aria-label="Mischia risposte">
                         <input type="checkbox" id="toggle-shuffle-answers" onchange="saveSettings()">
                         <span class="toggle-slider"></span>
                     </label>
@@ -681,59 +1381,92 @@
                         <span class="setting-title">Correzione istantanea</span>
                         <span class="setting-description">Mostra subito se la risposta è corretta/errata appena rispondi</span>
                     </div>
-                    <label class="switch">
+                    <label class="switch" aria-label="Correzione istantanea">
                         <input type="checkbox" id="toggle-instant-feedback" onchange="saveSettings()">
                         <span class="toggle-slider"></span>
                     </label>
                 </div>
             </div>
-            
+
             <!-- Modalità standard con slider -->
             <div class="slider-wrapper" id="slider-wrapper">
                 <div class="slider-label-container">
                     <span id="slider-label">Numero di domande: 10</span>
-                    <span id="slider-max-info">Max: 50</span>
+                    <span id="slider-max-info" class="slider-max-pill">Max: 50</span>
                 </div>
                 <div class="slider-container">
-                    <input id="slider" type="range" min="1" max="50" value="10" oninput="updateSliderLabelAndQuestions()" />
+                    <input id="slider" type="range" min="1" max="50" value="10" oninput="updateSliderLabelAndQuestions()" aria-label="Numero di domande" />
                 </div>
             </div>
 
             <!-- Modalità completa senza slider -->
             <div class="complete-mode-info" id="complete-mode-info" style="display:none;">
-                <span>ℹ️</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="12" y1="16" x2="12" y2="12"/>
+                    <line x1="12" y1="8" x2="12.01" y2="8"/>
+                </svg>
                 <span id="complete-mode-text">Verranno mostrate tutte le domande del capitolo (nessun limite).</span>
             </div>
-        </div>
+        </section>
 
         <!-- 4. Quiz Flow Container -->
-        <div id="quiz" class="quiz-container-flow"></div>
+        <section id="quiz" class="quiz-container-flow" aria-live="polite"></section>
 
         <!-- 5. Action buttons -->
         <div class="action-bar">
-            <button id="submitBtn" class="btn btn-primary" onclick="submitQuiz()">Invia Risposte</button>
-            <button id="restartBtn" class="btn btn-secondary" onclick="restartQuiz()">Ricomincia</button>
+            <div class="progress-summary" id="progress-summary" aria-label="Avanzamento risposte">
+                <span id="progress-text">0 / 0 risposte</span>
+                <div class="progress-track" aria-hidden="true">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <button id="submitBtn" class="btn btn-primary" onclick="submitQuiz()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Invia Risposte</span>
+                </button>
+                <button id="restartBtn" class="btn btn-secondary" onclick="restartQuiz()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                        <path d="M3 3v5h5"/>
+                    </svg>
+                    <span>Ricomincia</span>
+                </button>
+            </div>
         </div>
-    </div>
+    </main>
 
     <!-- MathJax per il rendering LaTeX -->
-    <script type="text/javascript" async src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script type="text/javascript" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <script>
+        // Metadati visivi per ciascuna sezione
+        const CATEGORY_META = {
+            capitoli: { label: "Capitolo", tagClass: "tag-capitoli" },
+            simulazione: { label: "Simulazione", tagClass: "tag-simulazione" },
+            strategia: { label: "Strategia", tagClass: "tag-strategia" }
+        };
+
         // Registro centralizzato dei dataset
         // Categoria "capitoli" -> mostra tutte le domande (senza slider)
         // Categoria "simulazione" -> permette di regolare il numero tramite lo slider
+        // Categoria "strategia" -> sezione dedicata a Strategia d'Impresa
         const DATASETS_REGISTRY = [
             { id: "economia", title: "Economia Politica", path: "dataset/question.json", category: "simulazione", mode: "slider", count: 71 },
             { id: "bd1", title: "Basi di Dati 1", path: "dataset/BD1.json", category: "simulazione", mode: "slider", count: 26 },
             { id: "ium", title: "Interazione Uomo-Macchina (IUM)", path: "dataset/IUM.json", category: "simulazione", mode: "slider", count: 100 },
             { id: "ium_hard", title: "IUM (Difficile)", path: "dataset/IUMhard.json", category: "simulazione", mode: "slider", count: 131 },
             { id: "m_generale", title: "Marketing - Generale (Tutti i capitoli)", path: "dataset/Marketing_Generale.json", category: "simulazione", mode: "slider", count: 297 },
-            { id: "sicurezza", title: "Sicurezza Informatica", path: "dataset/Sicurezza.json", category: "simulazione", mode: "slider", count: 62 }
+            { id: "sicurezza", title: "Sicurezza Informatica", path: "dataset/Sicurezza.json", category: "simulazione", mode: "slider", count: 62 },
+            { id: "strategia_sim", title: "Strategia d'Impresa - Simulazione", path: "dataset/Strategia_d_Impresa.json", category: "strategia", mode: "slider", count: 173 },
+            { id: "strategia_completo", title: "Strategia d'Impresa - Quiz Completo", path: "dataset/Strategia_d_Impresa.json", category: "strategia", mode: "complete", count: 173 },
+            { id: "strategia_dirette", title: "Strategia d'Impresa - Risposte Dirette (Ripasso)", path: "dataset/Strategia_d_Impresa_Risposte_Dirette.json", category: "strategia", mode: "complete", count: 16 }
         ];
 
-        // Aggiungiamo i capitoli di Marketing (1 a 23) come prima categoria: "capitoli" con modalità "complete" (senza slider)
+        // Aggiungiamo i capitoli di Marketing (1 a 23) come categoria "capitoli" con modalità "complete" (senza slider)
         const marketingCounts = {
             1: 17, 2: 17, 3: 24, 4: 15, 5: 15, 6: 15, 7: 11, 8: 10, 9: 15, 10: 15,
             11: 10, 12: 9, 13: 12, 14: 13, 15: 12, 16: 10, 17: 7, 18: 10, 19: 10,
@@ -753,13 +1486,14 @@
 
         // Categoria attiva di default: capitoli (Marketing Capitolo 1-23)
         let activeCategory = "capitoli";
-        let currentDataset = DATASETS_REGISTRY.find(ds => ds.category === activeCategory); // Trova il primo capitolo
-        
+        let currentDataset = DATASETS_REGISTRY.find(ds => ds.category === activeCategory);
+
         let allQuestions = [];
         let questions = [];
         let selectedAnswers = [];
         let numQuestions = 10;
-        
+        let loadRequestId = 0;
+
         // Cache client-side per evitare di scaricare più volte lo stesso JSON
         const datasetsCache = {};
 
@@ -772,6 +1506,20 @@
         const sliderWrapper = document.getElementById("slider-wrapper");
         const completeModeInfo = document.getElementById("complete-mode-info");
         const completeModeText = document.getElementById("complete-mode-text");
+        const searchInput = document.getElementById("dataset-search");
+        const searchClearBtn = document.getElementById("search-clear");
+        const progressText = document.getElementById("progress-text");
+        const progressFill = document.getElementById("progress-fill");
+
+        // Escaping HTML sicuro per stringhe inserite in template HTML
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
 
         // Risolve l'URL in modo dinamico per supportare sia l'hosting GitHub Pages che locale
         function getDatasetUrl(path) {
@@ -781,43 +1529,89 @@
             return path;
         }
 
+        // Aggiorna la barra colorata dello slider
+        function updateSliderFill() {
+            const min = parseFloat(slider.min) || 1;
+            const max = parseFloat(slider.max) || 1;
+            const val = parseFloat(slider.value) || min;
+            const pct = max <= min ? 100 : ((val - min) / (max - min)) * 100;
+            slider.style.setProperty("--slider-pct", `${pct}%`);
+        }
+
+        // Ritorna true se tutte le domande correnti sono a risposta diretta (1 sola opzione)
+        function isReviewDataset() {
+            return questions.length > 0 && questions.every(q => q.options.length === 1);
+        }
+
+        // Aggiorna l'indicatore delle risposte compilate (o rivelate in modalità ripasso)
+        function updateProgressBar() {
+            const total = questions.length;
+            const completed = selectedAnswers.filter(ans => ans !== null).length;
+            const unit = isReviewDataset()
+                ? (total === 1 ? "rivelata" : "rivelate")
+                : (total === 1 ? "risposta" : "risposte");
+            progressText.textContent = `${completed} / ${total} ${unit}`;
+            const pct = total > 0 ? (completed / total) * 100 : 0;
+            progressFill.style.width = `${pct}%`;
+        }
+
         // Inizializza la griglia delle card
         function renderDatasetGrid() {
             const grid = document.getElementById("dataset-grid");
             grid.innerHTML = "";
-            
-            const searchVal = document.getElementById("dataset-search").value.toLowerCase();
-            
-            DATASETS_REGISTRY.forEach(ds => {
-                // Filtro categoria
-                if (ds.category !== activeCategory) {
-                    return;
-                }
-                
-                // Filtro ricerca
-                if (searchVal && !ds.title.toLowerCase().includes(searchVal)) {
-                    return;
-                }
-                
-                const isSelected = ds.id === currentDataset.id;
-                
+
+            const searchVal = searchInput.value.trim().toLowerCase();
+            searchClearBtn.classList.toggle("visible", searchVal.length > 0);
+
+            const filtered = DATASETS_REGISTRY.filter(ds => {
+                if (ds.category !== activeCategory) return false;
+                if (searchVal && !ds.title.toLowerCase().includes(searchVal)) return false;
+                return true;
+            });
+
+            if (filtered.length === 0) {
+                const empty = document.createElement("div");
+                empty.className = "empty-state";
+                empty.textContent = searchVal
+                    ? `Nessun quiz trovato per "${searchInput.value.trim()}".`
+                    : "Nessun quiz disponibile in questa sezione.";
+                grid.appendChild(empty);
+                return;
+            }
+
+            filtered.forEach(ds => {
+                const isSelected = currentDataset && ds.id === currentDataset.id;
+                const meta = CATEGORY_META[ds.category] || { label: ds.category, tagClass: "tag-simulazione" };
+
                 const card = document.createElement("div");
-                card.className = `dataset-card ${isSelected ? 'selected' : ''}`;
+                card.className = `dataset-card${isSelected ? " selected" : ""}`;
+                card.setAttribute("role", "button");
+                card.setAttribute("tabindex", "0");
+                card.setAttribute("aria-pressed", isSelected ? "true" : "false");
                 card.onclick = () => selectDataset(ds.id);
-                
-                const badgeText = ds.category === "capitoli" ? "Capitolo" : "Simulazione";
-                const tagClass = `tag-${ds.category}`;
-                
+                card.onkeydown = (e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        selectDataset(ds.id);
+                    }
+                };
+
                 card.innerHTML = `
                     <div class="dataset-card-header">
-                        <span class="category-tag ${tagClass}">${badgeText}</span>
+                        <span class="category-tag ${meta.tagClass}">${escapeHtml(meta.label)}</span>
                         <div class="dataset-info">
-                            <span>📝</span> <span>${ds.count} domande</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="16" y1="13" x2="8" y2="13"/>
+                                <line x1="16" y1="17" x2="8" y2="17"/>
+                            </svg>
+                            <span>${ds.count} domande</span>
                         </div>
                     </div>
-                    <h4 class="dataset-title">${ds.title}</h4>
+                    <h4 class="dataset-title">${escapeHtml(ds.title)}</h4>
                 `;
-                
+
                 grid.appendChild(card);
             });
         }
@@ -825,13 +1619,18 @@
         // Filtra i dataset per categoria (tab)
         function filterCategory(category) {
             activeCategory = category;
-            
-            // Aggiorna classi attive sui tab dei filtri
+
+            // Aggiorna classi attive e aria-selected sui tab dei filtri
             document.querySelectorAll(".filter-btn").forEach(btn => {
                 btn.classList.remove("active");
+                btn.setAttribute("aria-selected", "false");
             });
-            document.getElementById(`tab-${category}`).classList.add("active");
-            
+            const activeTab = document.getElementById(`tab-${category}`);
+            if (activeTab) {
+                activeTab.classList.add("active");
+                activeTab.setAttribute("aria-selected", "true");
+            }
+
             // Trova il primo dataset disponibile nella categoria per autoselezionarlo
             const firstInCat = DATASETS_REGISTRY.find(ds => ds.category === activeCategory);
             if (firstInCat) {
@@ -846,46 +1645,51 @@
             renderDatasetGrid();
         }
 
-        // Seleziona un dataset dalla griglia
-        function selectDataset(id) {
-            const selectedDs = DATASETS_REGISTRY.find(ds => ds.id === id);
-            if (!selectedDs) return;
-            
-            currentDataset = selectedDs;
-            
-            // Aggiorna l'aspetto grafico della selezione
+        // Pulisce la barra di ricerca
+        function clearSearch() {
+            searchInput.value = "";
             renderDatasetGrid();
-            
-            // Aggiorna l'area dei dettagli del dataset selezionato
+            searchInput.focus();
+        }
+
+        // Aggiorna i controlli di modalità (slider vs studio completo) per il dataset attivo
+        function applyDatasetModeUI() {
+            const meta = CATEGORY_META[currentDataset.category] || { label: currentDataset.category, tagClass: "tag-simulazione" };
             const badge = document.getElementById("selected-badge");
-            badge.className = `category-tag tag-${currentDataset.category}`;
-            badge.textContent = currentDataset.category === "capitoli" ? "Capitolo" : "Simulazione";
-            
+            badge.className = `category-tag ${meta.tagClass}`;
+            badge.textContent = meta.label;
             document.getElementById("selected-title").textContent = currentDataset.title;
-            
-            // Gestione dei controlli in base alla modalità (complete vs slider)
+
             if (currentDataset.mode === "complete") {
-                // Nasconde lo slider e mostra l'avviso che saranno caricate tutte le domande
                 sliderWrapper.style.display = "none";
                 completeModeInfo.style.display = "flex";
-                completeModeText.textContent = `Studio completo: verranno visualizzate tutte le ${currentDataset.count} domande del capitolo.`;
+                completeModeText.textContent = currentDataset.id === "strategia_dirette"
+                    ? `Modalità ripasso attivo: vengono mostrate tutte le ${currentDataset.count} domande a risposta diretta. Clicca su ciascuna scheda per rivelare la risposta.`
+                    : `Studio completo: verranno visualizzate tutte le ${currentDataset.count} domande del quiz.`;
                 numQuestions = currentDataset.count;
             } else {
-                // Mostra lo slider per personalizzare
-                sliderWrapper.style.display = "block";
+                sliderWrapper.style.display = "flex";
                 completeModeInfo.style.display = "none";
-                
-                // Configura il range dello slider
+
                 slider.max = currentDataset.count;
                 sliderMaxInfo.textContent = `Max: ${currentDataset.count}`;
-                
+
                 const defaultVal = Math.min(10, currentDataset.count);
                 slider.value = defaultVal;
                 numQuestions = defaultVal;
                 sliderLabel.textContent = `Numero di domande: ${numQuestions}`;
+                updateSliderFill();
             }
-            
-            // Carica le domande
+        }
+
+        // Seleziona un dataset dalla griglia
+        function selectDataset(id) {
+            const selectedDs = DATASETS_REGISTRY.find(ds => ds.id === id);
+            if (!selectedDs) return;
+
+            currentDataset = selectedDs;
+            renderDatasetGrid();
+            applyDatasetModeUI();
             loadQuestions(currentDataset);
         }
 
@@ -901,42 +1705,85 @@
         function updateSliderLabelAndQuestions() {
             numQuestions = parseInt(slider.value, 10);
             sliderLabel.textContent = `Numero di domande: ${numQuestions}`;
+            updateSliderFill();
             if (allQuestions.length > 0) {
                 setupQuestionsToShow();
             }
         }
 
-        // Caricamento dei dati con cache client-side
+        // Esegue il rendering LaTeX in modo sicuro con MathJax 3
+        function typesetMath() {
+            if (window.MathJax) {
+                if (typeof MathJax.typesetPromise === "function") {
+                    MathJax.typesetPromise([quizContainer]).catch(() => {});
+                } else if (typeof MathJax.typeset === "function") {
+                    MathJax.typeset();
+                }
+            }
+        }
+
+        // Caricamento dei dati con cache client-side e protezione contro race condition
         function loadQuestions(dataset) {
+            const requestId = ++loadRequestId;
             const datasetUrl = getDatasetUrl(dataset.path);
-            
-            if (datasetsCache[dataset.id]) {
-                allQuestions = datasetsCache[dataset.id];
+
+            if (datasetsCache[dataset.path]) {
+                allQuestions = datasetsCache[dataset.path];
                 setupQuestionsToShow();
                 return;
             }
-            
-            // Mostra animazione di caricamento o testo temporaneo nel quiz container
-            quizContainer.innerHTML = "<div class='section-card' style='text-align:center;'>Caricamento domande in corso...</div>";
+
+            quizContainer.innerHTML = `
+                <div class="section-card loading-card">
+                    <div class="spinner" aria-hidden="true"></div>
+                    <span>Caricamento domande in corso...</span>
+                </div>
+            `;
             submitBtn.disabled = true;
+            progressText.textContent = "0 / 0 risposte";
+            progressFill.style.width = "0%";
 
             fetch(datasetUrl)
-                .then(response => response.json())
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error(`HTTP ${response.status}`);
+                    }
+                    return response.json();
+                })
                 .then(data => {
-                    // Salva in cache
-                    datasetsCache[dataset.id] = data;
+                    if (requestId !== loadRequestId) return;
+                    if (!Array.isArray(data)) {
+                        throw new Error("Formato dataset non valido");
+                    }
+
+                    datasetsCache[dataset.path] = data;
                     allQuestions = data;
+
+                    // Sincronizza il conteggio su tutte le voci che condividono lo stesso file
+                    if (dataset.count !== data.length) {
+                        DATASETS_REGISTRY.forEach(entry => {
+                            if (entry.path === dataset.path) entry.count = data.length;
+                        });
+                        renderDatasetGrid();
+                        applyDatasetModeUI();
+                    }
+
                     setupQuestionsToShow();
                 })
                 .catch(error => {
+                    if (requestId !== loadRequestId) return;
                     console.error("Errore durante il caricamento delle domande:", error);
+                    allQuestions = [];
+                    questions = [];
+                    selectedAnswers = [];
+                    updateProgressBar();
                     quizContainer.innerHTML = `
-                        <div class='section-card' style='text-align:center; border-left: 5px solid var(--incorrect-color);'>
-                            <h3 style='color: var(--incorrect-color); margin-top:0;'>Errore di caricamento</h3>
-                            <p>Impossibile caricare il dataset selezionato. Se stai aprendo il file HTML direttamente senza un server web (es. via file://), prova a utilizzare un server locale o a caricare i dataset da rete.</p>
+                        <div class="section-card error-card">
+                            <h3>Errore di caricamento</h3>
+                            <p>Impossibile caricare il dataset selezionato. Se stai aprendo il file HTML direttamente senza un server web (es. via <code>file://</code>), avvia un server locale (<code>python3 -m http.server 8000</code>) e riprova.</p>
+                            <button type="button" class="btn btn-primary" onclick="loadQuestions(currentDataset)">Riprova</button>
                         </div>
                     `;
-                    alert("Impossibile caricare le domande. Riprova più tardi.");
                 });
         }
 
@@ -969,22 +1816,23 @@
         // Imposta le domande da visualizzare in base alla modalità selezionata e ai toggle di ordinamento
         function setupQuestionsToShow() {
             const shuffleQuestions = document.getElementById("toggle-shuffle-questions").checked;
-            
+
             // Creiamo una copia per non sporcare allQuestions in cache
-            let tempQuestions = [...allQuestions];
-            
+            const tempQuestions = [...allQuestions];
+
             if (shuffleQuestions) {
                 shuffleArray(tempQuestions);
             }
-            
+
             if (currentDataset.mode === "complete") {
                 questions = tempQuestions;
             } else {
                 questions = tempQuestions.slice(0, numQuestions);
             }
-            
+
             displayQuestions();
-            submitBtn.disabled = false;
+            submitBtn.disabled = questions.length === 0;
+            updateProgressBar();
 
             // Rimuovi la card dei risultati se presente
             const scoreCard = document.getElementById("score-card-result");
@@ -997,10 +1845,38 @@
             selectedAnswers = Array(questions.length).fill(null);
 
             const shuffleAnswers = document.getElementById("toggle-shuffle-answers").checked;
+            const total = questions.length;
 
             questions.forEach((question, index) => {
                 const questionCard = document.createElement("div");
                 questionCard.className = "question-card";
+                questionCard.id = `question-card-${index}`;
+
+                const questionHeader = document.createElement("div");
+                questionHeader.className = "question-header";
+
+                const questionMeta = document.createElement("div");
+                questionMeta.className = "question-meta";
+
+                const questionNumber = document.createElement("span");
+                questionNumber.className = "question-number";
+                questionNumber.textContent = `Domanda ${index + 1} di ${total}`;
+                questionMeta.appendChild(questionNumber);
+
+                if (question.options.length === 1) {
+                    const hintBadge = document.createElement("span");
+                    hintBadge.className = "question-hint";
+                    hintBadge.textContent = "Risposta diretta";
+                    questionMeta.appendChild(hintBadge);
+                }
+
+                const questionStatus = document.createElement("span");
+                questionStatus.className = "question-status";
+                questionStatus.id = `question-status-${index}`;
+
+                questionHeader.appendChild(questionMeta);
+                questionHeader.appendChild(questionStatus);
+                questionCard.appendChild(questionHeader);
 
                 const questionText = document.createElement("div");
                 questionText.className = "question-text";
@@ -1016,48 +1892,118 @@
                 const optionsList = document.createElement("div");
                 optionsList.className = "options-list";
 
-                // Creiamo un array che mantiene l'indice originale della risposta per validarla post-scelta
-                let shuffledOptions = question.options.map((option, i) => ({
-                    text: option,
-                    originalIndex: i
-                }));
+                if (question.options.length === 1) {
+                    const revealBtn = document.createElement("button");
+                    revealBtn.type = "button";
+                    revealBtn.className = "direct-reveal-btn";
+                    revealBtn.id = `reveal-btn-${index}`;
+                    revealBtn.setAttribute("aria-expanded", "false");
+                    revealBtn.dataset.answerText = question.options[0];
+                    revealBtn.innerHTML = `
+                        <span class="reveal-content">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            <span class="reveal-text">Mostra risposta</span>
+                        </span>
+                        <span class="reveal-meta">Rivela</span>
+                    `;
+                    revealBtn.onclick = () => toggleDirectReveal(index);
+                    optionsList.appendChild(revealBtn);
+                } else {
+                    // Manteniamo l'indice originale della risposta per validarla dopo la scelta
+                    const shuffledOptions = question.options.map((option, i) => ({
+                        text: option,
+                        originalIndex: i
+                    }));
 
-                if (shuffleAnswers) {
-                    shuffleArray(shuffledOptions); // Mescoliamo le opzioni se attivo
-                }
-
-                shuffledOptions.forEach((option, optionIndex) => {
-                    const optionLabel = document.createElement("label");
-                    optionLabel.className = "option-label";
-                    optionLabel.id = `label-${index}-${option.originalIndex}`;
-
-                    const radioInput = document.createElement("input");
-                    radioInput.type = "radio";
-                    radioInput.name = `question${index}`;
-                    radioInput.value = option.originalIndex;
-                    radioInput.onchange = () => selectAnswer(index, option.originalIndex);
-
-                    optionLabel.appendChild(radioInput);
-
-                    const textSpan = document.createElement("span");
-                    if (containsLaTeX(option.text)) {
-                        textSpan.innerHTML = `$$${option.text}$$`;
-                    } else {
-                        textSpan.textContent = option.text;
+                    if (shuffleAnswers) {
+                        shuffleArray(shuffledOptions);
                     }
-                    optionLabel.appendChild(textSpan);
 
-                    optionsList.appendChild(optionLabel);
-                });
+                    shuffledOptions.forEach(option => {
+                        const optionLabel = document.createElement("label");
+                        optionLabel.className = "option-label";
+                        optionLabel.id = `label-${index}-${option.originalIndex}`;
+
+                        const radioInput = document.createElement("input");
+                        radioInput.type = "radio";
+                        radioInput.name = `question${index}`;
+                        radioInput.value = option.originalIndex;
+                        radioInput.onchange = () => selectAnswer(index, option.originalIndex);
+
+                        optionLabel.appendChild(radioInput);
+
+                        const textSpan = document.createElement("span");
+                        textSpan.className = "option-text";
+                        if (containsLaTeX(option.text)) {
+                            textSpan.innerHTML = `$$${option.text}$$`;
+                        } else {
+                            textSpan.textContent = option.text;
+                        }
+                        optionLabel.appendChild(textSpan);
+
+                        optionLabel.insertAdjacentHTML(
+                            "beforeend",
+                            `<svg class="option-feedback-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>` +
+                            `<svg class="option-feedback-icon cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`
+                        );
+
+                        optionsList.appendChild(optionLabel);
+                    });
+                }
 
                 questionCard.appendChild(optionsList);
                 quizContainer.appendChild(questionCard);
             });
 
-            // Avvia la formattazione di LaTeX tramite MathJax
-            if (window.MathJax && MathJax.typeset) {
-                MathJax.typeset();
+            const submitLabel = submitBtn.querySelector("span");
+            if (submitLabel) {
+                submitLabel.textContent = isReviewDataset() ? "Mostra tutte" : "Invia Risposte";
             }
+
+            typesetMath();
+        }
+
+        // Alterna la visualizzazione della risposta diretta per il ripasso attivo
+        function toggleDirectReveal(questionIndex, forceReveal) {
+            const btn = document.getElementById(`reveal-btn-${questionIndex}`);
+            if (!btn) return;
+
+            const isCurrentlyRevealed = btn.classList.contains("revealed");
+            const shouldReveal = typeof forceReveal === "boolean" ? forceReveal : !isCurrentlyRevealed;
+            const textEl = btn.querySelector(".reveal-text");
+            const metaEl = btn.querySelector(".reveal-meta");
+            const svgEl = btn.querySelector("svg");
+
+            if (shouldReveal) {
+                btn.classList.add("revealed");
+                btn.setAttribute("aria-expanded", "true");
+                const answerText = btn.dataset.answerText || "";
+                if (containsLaTeX(answerText)) {
+                    textEl.innerHTML = `$$${answerText}$$`;
+                    typesetMath();
+                } else {
+                    textEl.textContent = answerText;
+                }
+                if (metaEl) metaEl.textContent = "Nascondi";
+                if (svgEl) {
+                    svgEl.innerHTML = `<polyline points="20 6 9 17 4 12"/>`;
+                }
+                selectedAnswers[questionIndex] = 0;
+            } else {
+                btn.classList.remove("revealed");
+                btn.setAttribute("aria-expanded", "false");
+                textEl.textContent = "Mostra risposta";
+                if (metaEl) metaEl.textContent = "Rivela";
+                if (svgEl) {
+                    svgEl.innerHTML = `<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>`;
+                }
+                selectedAnswers[questionIndex] = null;
+            }
+
+            updateProgressBar();
         }
 
         // Controlla se la stringa contiene notazione LaTeX
@@ -1066,43 +2012,67 @@
             return latexPattern.test(text);
         }
 
+        // Aggiorna lo stato visivo della card domanda (badge corretta/errata/non risposta)
+        function setQuestionStatus(questionIndex, state) {
+            const card = document.getElementById(`question-card-${questionIndex}`);
+            const status = document.getElementById(`question-status-${questionIndex}`);
+            if (!card || !status) return;
+
+            card.classList.remove("state-correct", "state-incorrect");
+            status.className = "question-status";
+
+            if (state === "correct") {
+                card.classList.add("state-correct");
+                status.classList.add("correct");
+                status.textContent = "Corretta";
+            } else if (state === "incorrect") {
+                card.classList.add("state-incorrect");
+                status.classList.add("incorrect");
+                status.textContent = "Errata";
+            } else if (state === "unanswered") {
+                status.classList.add("unanswered");
+                status.textContent = "Non risposta";
+            }
+        }
+
         // Registra la risposta selezionata dall'utente
         function selectAnswer(questionIndex, optionIndex) {
             selectedAnswers[questionIndex] = optionIndex;
-            
+            updateProgressBar();
+
             const instantFeedback = document.getElementById("toggle-instant-feedback").checked;
 
             if (instantFeedback) {
                 const question = questions[questionIndex];
 
-                // Disabilita tutti gli input per questa domanda per "bloccare" la risposta
+                // Disabilita tutti gli input per questa domanda per bloccare la risposta
                 document.querySelectorAll(`input[name="question${questionIndex}"]`).forEach(input => {
                     input.disabled = true;
                     const label = input.closest(".option-label");
                     if (label) label.classList.remove("selected");
                 });
 
-                // Applica colore verde alla risposta corretta
+                // Evidenzia la risposta corretta
                 const correctLabel = document.getElementById(`label-${questionIndex}-${question.correctIndex}`);
                 if (correctLabel) {
                     correctLabel.classList.add("correct");
                 }
 
-                // Se l'utente ha sbagliato, applica colore rosso a quella selezionata
-                if (optionIndex !== question.correctIndex) {
+                if (optionIndex === question.correctIndex) {
+                    setQuestionStatus(questionIndex, "correct");
+                } else {
                     const incorrectLabel = document.getElementById(`label-${questionIndex}-${optionIndex}`);
                     if (incorrectLabel) {
                         incorrectLabel.classList.add("incorrect");
                     }
+                    setQuestionStatus(questionIndex, "incorrect");
                 }
             } else {
-                // Rimuovi classe selezionata da tutte le etichette della domanda
                 document.querySelectorAll(`input[name="question${questionIndex}"]`).forEach(input => {
                     const label = input.closest(".option-label");
                     if (label) label.classList.remove("selected");
                 });
-                
-                // Aggiungi la classe selezionata alla risposta cliccata
+
                 const selectedLabel = document.getElementById(`label-${questionIndex}-${optionIndex}`);
                 if (selectedLabel) {
                     selectedLabel.classList.add("selected");
@@ -1110,14 +2080,28 @@
             }
         }
 
-        // Invia il quiz e mostra le risposte e il punteggio
+        // Invia il quiz e mostra le risposte e il punteggio (o rivela tutto in modalità ripasso)
         function submitQuiz() {
+            if (questions.length === 0) return;
+
+            if (isReviewDataset()) {
+                questions.forEach((_, index) => toggleDirectReveal(index, true));
+                submitBtn.disabled = true;
+                return;
+            }
+
             let correctAnswersCount = 0;
 
             questions.forEach((question, index) => {
-                const isCorrect = selectedAnswers[index] === question.correctIndex;
+                const answer = selectedAnswers[index];
+                const isCorrect = answer === question.correctIndex;
                 if (isCorrect) {
                     correctAnswersCount++;
+                    setQuestionStatus(index, "correct");
+                } else if (answer === null) {
+                    setQuestionStatus(index, "unanswered");
+                } else {
+                    setQuestionStatus(index, "incorrect");
                 }
 
                 // Disabilita tutte le opzioni di questa domanda
@@ -1127,13 +2111,11 @@
                     const label = input.closest(".option-label");
                     if (!label) return;
 
-                    // Rimuovi lo stato "selezionato" standard
                     label.classList.remove("selected");
 
-                    // Applica le classi per risposte corrette ed errate
                     if (val === question.correctIndex) {
                         label.classList.add("correct");
-                    } else if (val === selectedAnswers[index]) {
+                    } else if (val === answer) {
                         label.classList.add("incorrect");
                     }
                 });
@@ -1141,9 +2123,17 @@
 
             submitBtn.disabled = true;
 
-            // Calcola il punteggio percentuale
             const totalQuestions = questions.length;
-            const percentage = (correctAnswersCount / totalQuestions) * 100;
+            const percentage = totalQuestions > 0 ? (correctAnswersCount / totalQuestions) * 100 : 0;
+            const roundedPct = Math.round(percentage);
+            const scoreDeg = (percentage / 100) * 360;
+
+            let scoreAccent = "#b3261e";
+            if (percentage >= 75) {
+                scoreAccent = "#1e8e3e";
+            } else if (percentage >= 50) {
+                scoreAccent = "#d97706";
+            }
 
             // Rimuovi eventuali card punteggio precedenti
             const oldScoreCard = document.getElementById("score-card-result");
@@ -1155,62 +2145,52 @@
             const scoreCard = document.createElement("div");
             scoreCard.className = "section-card score-card";
             scoreCard.id = "score-card-result";
-            
+            scoreCard.style.setProperty("--score-accent", scoreAccent);
+            scoreCard.style.setProperty("--score-deg", `${scoreDeg}deg`);
+
             scoreCard.innerHTML = `
                 <h2>Risultati del Test</h2>
-                <p>Ecco il riepilogo delle tue risposte per il dataset <strong>${currentDataset.title}</strong>.</p>
+                <p class="score-subtitle">Riepilogo delle tue risposte per <strong>${escapeHtml(currentDataset.title)}</strong>.</p>
                 <div class="score-circle">
                     <span class="score-val">${correctAnswersCount}/${totalQuestions}</span>
-                    <span class="score-pct">${Math.round(percentage)}%</span>
+                    <span class="score-pct">${roundedPct}%</span>
                 </div>
             `;
 
             // Aggiunge la gif appropriata in base al punteggio ottenuto
             const gifElement = document.createElement("img");
             gifElement.className = "reaction-gif";
+            gifElement.alt = "GIF di reazione al punteggio";
             if (percentage === 100) {
                 gifElement.src = "src/cat-cat-jumping.gif";
             } else if (percentage >= 75) {
                 gifElement.src = "src/happy-cat-funny-smiling-grin-2cxp5723g93tahsv.gif";
             } else if (percentage >= 50) {
                 gifElement.src = "src/shocked-surprised.gif";
-            } else if (percentage >= 25) {
-                gifElement.src = "src/cat-depressed.gif";
             } else {
-                gifElement.src = "src/cat-depressed.gif"; // Fallback sotto il 25%
+                gifElement.src = "src/cat-depressed.gif";
             }
             scoreCard.appendChild(gifElement);
-            
-            // Posiziona i risultati all'inizio del quiz container per una migliore visibilità
-            quizContainer.insertBefore(scoreCard, quizContainer.firstChild);
 
-            // Ricarica LaTeX per i risultati
-            if (window.MathJax && MathJax.typeset) {
-                MathJax.typeset();
-            }
-            
-            // Scroll automatico fino ai risultati
-            scoreCard.scrollIntoView({ behavior: "smooth" });
+            quizContainer.insertBefore(scoreCard, quizContainer.firstChild);
+            typesetMath();
+            scoreCard.scrollIntoView({ behavior: "smooth", block: "start" });
         }
 
         // Ricomincia il quiz con le stesse impostazioni
         function restartQuiz() {
             if (allQuestions.length > 0) {
                 setupQuestionsToShow();
-                
-                // Rimuovi la card dei risultati se presente
                 const scoreCard = document.getElementById("score-card-result");
                 if (scoreCard) scoreCard.remove();
-                
-                // Scroll in alto
-                document.getElementById("quiz").scrollIntoView({ behavior: "smooth" });
+                quizContainer.scrollIntoView({ behavior: "smooth", block: "start" });
             }
         }
 
-        // Avvio all'avvio della pagina
+        // Avvio all'apertura della pagina
         window.onload = () => {
-            loadSettings(); // Carica le impostazioni utente memorizzate
-            filterCategory("capitoli"); // Seleziona la modalità Capitoli di default
+            loadSettings();
+            filterCategory("capitoli");
         };
     </script>
 </body>

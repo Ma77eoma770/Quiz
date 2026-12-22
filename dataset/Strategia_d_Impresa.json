@@ -1,0 +1,1558 @@
+[
+    {
+        "question": "La strategia d'impresa può essere definita come:",
+        "options": [
+            "Un piano volto a conseguire un vantaggio competitivo",
+            "La capacità di ottenere profitti superiori rispetto ai competitors nel lungo periodo",
+            "La missione dell'impresa"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Definisce operativamente le attività di produzione, finanza e marketing necessarie per l'implementazione della strategia competitiva:",
+        "options": [
+            "Strategia a livello corporate",
+            "Strategia funzionale",
+            "Strategia a livello business"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "È una dimensione da valutare nell'ambito dell'analisi dell'ambiente generale:",
+        "options": [
+            "Prodotti sostitutivi",
+            "Concorrenti potenziali",
+            "Sviluppo tecnologico"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Il modello VRIO:",
+        "options": [
+            "Indaga la sostenibilità del vantaggio competitivo",
+            "Consente di valutare la bontà degli investimenti finanziari di un'impresa",
+            "Basa sui segmenti attribuiti la creazione del vantaggio competitivo: valore, responsabilità, investimenti e organizzazione"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il raggiungimento di economie di scala fa leva su alcune fonti:",
+        "options": [
+            "Ripartizione dei costi totali sul fatturato totale e reperimento di input sui mercati internazionali",
+            "Distribuzione di costi variabili sulle quantità prodotte e accesso ai canali distributivi",
+            "Ripartizione dei costi fissi su elevati volumi di produzione e specializzazione delle risorse e delle competenze"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "L'integrazione verticale a monte:",
+        "options": [
+            "Corrisponde all'internalizzazione di tutte le fasi in cui si articola il processo produttivo",
+            "Corrisponde all'internalizzazione delle fasi della catena del valore svolte dai fornitori",
+            "Corrisponde all'esternalizzazione delle attività poste a monte della filiera produttiva"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Il modello di business di Dell:",
+        "options": [
+            "Si basa su una rete di alleanze con diversi istituti di credito che nel tempo hanno finanziato numerosi progetti innovativi",
+            "È centrato nell'esternalizzazione delle attività a minor valore aggiunto",
+            "Fa leva sulla diversificazione non correlata"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Quali sono le dimensioni del modello di Ansoff?",
+        "options": [
+            "Prodotti e mercati",
+            "Rischio e rendimento",
+            "Crescita del settore e quota di mercato"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "I principali rischi delle alleanze strategiche:",
+        "options": [
+            "Hold-up e misrepresentation",
+            "Coordinamento e flessibilità",
+            "Integrazione delle rispettive strategie tra le imprese partner"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Le alleanze di tipo contrattuale (non equity) possono riguardare:",
+        "options": [
+            "Joint ventures",
+            "Nessuna delle precedenti",
+            "Accordi di licenza e fornitura"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Una strategia globale prevede:",
+        "options": [
+            "La vendita di prodotti standardizzati in diversi Paesi",
+            "L'acquisto di input nei Paesi in cui essi hanno un basso costo",
+            "L'adattamento dei prodotti ai gusti ed alle esigenze dei mercati locali"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il successo di Netflix nel mercato dell'home movie entertainment:",
+        "options": [
+            "È legato all'acquisizione di Blockbuster",
+            "È legato a innovazioni incrementali",
+            "È legato a innovazioni di rottura"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Nell'ambito del processo innovativo, un'innovazione è:",
+        "options": [
+            "La commercializzazione di un nuovo prodotto/servizio o l'attuazione di un nuovo modello di business",
+            "La creazione di qualcosa di unico sviluppato attraverso nuova conoscenza o la combinazione di conoscenze",
+            "Una scoperta scientifica rispetto ad un fenomeno o un concetto finora sconosciuto"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Una strategia di arbitraggio si realizza sfruttando le differenze:",
+        "options": [
+            "Relative al costo del capitale in diversi Paesi",
+            "Tra i costi di acquisto dei prodotti in diversi Paesi",
+            "Entrambe le precedenti"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "È un elemento del modello 7S:",
+        "options": [
+            "Staffing",
+            "Selection",
+            "Schedule"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "CSR (Corporate Social Responsibility) è:",
+        "options": [
+            "Il Corporate Strategy Report, ovvero il sistema di rendicontazione agli stakeholder dei risultati ottenuti",
+            "L'integrazione su base volontaria da parte delle imprese delle istanze sociali ed ambientali nelle loro attività e nell'interazione con gli stakeholder",
+            "Un rating di sostenibilità (Corporate Social Rating) che valuta le performance nell'ottica della triple bottom line"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "L'imprenditoria sociale:",
+        "options": [
+            "È relativa alle imprese non profit, o del terzo settore, che perseguono finalità di tipo non economico",
+            "È volta alla massimizzazione del profitto dell'impresa attraverso iniziative utili sotto il profilo sociale ed ambientale",
+            "È data da iniziative imprenditoriali finalizzate alla creazione congiunta di valore sociale ed economico, attraverso un business model innovativo"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "L'integrazione verticale a valle:",
+        "options": [
+            "Fa sì che imprese partner svolgano per conto del produttore le attività di distribuzione e assistenza al cliente",
+            "Allunga la struttura del canale distributivo",
+            "Accorcia la struttura del canale distributivo"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Cosa provoca nei clienti l'integrazione verticale a valle di un'impresa?",
+        "options": [
+            "Reazione positiva, meno costi",
+            "Reazione positiva, si afferma il committente dell'impresa",
+            "Reazione negativa, la vedono come una sorta di concorrenza"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Prodotti come zucchero e caffè:",
+        "options": [
+            "Sono delle commodities",
+            "Sono beni complementari",
+            "Sono beni collegati"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "La brand image:",
+        "options": [
+            "È la parte visuale del brand-logo",
+            "È l'immagine della marca così come viene percepita dai consumatori",
+            "È l'immagine con cui l'impresa si propone sul mercato"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Le \"3 I\" del successo di Luxottica sono:",
+        "options": [
+            "Immaginazione, investimenti, internalizzazione",
+            "Innovazione, internazionalizzazione e integrazione",
+            "Innovazione, internazionalizzazione e investimenti"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "La diversificazione può avvenire tramite acquisizioni, alleanze o investimenti diretti. Quest'ultima opzione conviene quando:",
+        "options": [
+            "L'impresa dispone di risorse di front-end (e back-end) facilmente spendibili in nuovi business",
+            "L'impresa ha bisogno di effetti di scala e di un time to market breve",
+            "L'impresa dispone di elevata liquidità"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Lo Strategic Journey di Unilever:",
+        "options": [
+            "Ha portato l'azienda dal modello di business transnazionale a quello globale",
+            "Ha portato l'azienda a diventare una conglomerata con un modello organizzativo centralizzato",
+            "Ha portato l'azienda dal modello globale a quello transnazionale"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Negli ultimi anni la società Enel ha centrato le proprie strategie su:",
+        "options": [
+            "Digitalization",
+            "Customer focus",
+            "Entrambe le precedenti"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Se in un settore vi sono elevate economie di scala:",
+        "options": [
+            "La struttura di mercato tende all'oligopolio",
+            "La struttura di mercato tende a frammentarsi",
+            "La struttura di mercato tende al monopolio"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il baricentro strategico:",
+        "options": [
+            "È costituito dal board dei direttori che hanno il compito di definire le strategie dell'impresa",
+            "È costituito dall'insieme di fattori che, nel lungo periodo, ispirano l'approccio al mercato e le dinamiche evolutive dell'impresa",
+            "Nell'ambito della resource-based view, è costituito dalle risorse e dalle competenze strategiche detenute dall'impresa"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "La strategia di differenziazione:",
+        "options": [
+            "Si ottiene offrendo prodotti di elevata qualità",
+            "Si basa su una product offering di valore, dalle caratteristiche uniche",
+            "Si persegue garantendo un consumer surplus più elevato rispetto a quello proposto dai competitors"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La diversificazione correlata si ha quando:",
+        "options": [
+            "L'azienda investe in settori high tech caratterizzati tra loro da una correlazione di tipo tecnologico",
+            "L'azienda entra in nuovi settori caratterizzati da una complementarità con il core business",
+            "L'azienda decide di acquisire uno o più concorrenti in mercati geografici limitrofi"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Il Consumer Surplus è:",
+        "options": [
+            "La differenza tra il beneficio percepito dal consumatore e i costi sostenuti dall'impresa",
+            "Un vantaggio competitivo costruito su una combinazione originale di elementi di costo e di differenziazione",
+            "La differenza tra il beneficio percepito dal consumatore e il prezzo pagato"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "L'incumbent è:",
+        "options": [
+            "Un fornitore di risorse essenziali che detiene elevato potere negoziale",
+            "Un concorrente potenziale che può entrare e rivoluzionare un dato settore attraverso innovazioni dirompenti",
+            "Un'impresa consolidata, che opera in un settore da tempo e con una posizione competitiva affermata"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La legge dell'esperienza afferma:",
+        "options": [
+            "L'efficacia del management aumenta all'aumentare degli anni di presidio della specifica funzione",
+            "Lo svolgimento congiunto di più attività è più efficiente rispetto allo svolgimento delle medesime attività in modo separato",
+            "Il costo unitario di produzione si riduce all'aumentare del volume cumulato di produzione"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Tecniche utilizzate per identificare le fonti di differenziazione:",
+        "options": [
+            "Indagini di mercato e mappatura dei punti di forza e debolezza delle imprese concorrenti",
+            "Ricerche di mercato e corporate communication",
+            "Segmentazione del mercato e analisi della catena di consumo"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Il nuovo strategic concept \"Open Power\" di Enel si propone di creare:",
+        "options": [
+            "Valore economico",
+            "Valore condiviso",
+            "Valore contabile"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Tra le fonti di differenziazione troviamo:",
+        "options": [
+            "Caratteristiche del prodotto, servizio, immagine",
+            "Qualità, job to be done, identity",
+            "Affidabilità, performance, merchandising"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Quando l'innovazione porta al miglioramento dei prodotti e dei processi produttivi:",
+        "options": [
+            "È incrementale",
+            "È radicale",
+            "È speculare"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Secondo lo schema Canvas, l'innovazione del modello di business può essere realizzata modificando diversi elementi, tra cui:",
+        "options": [
+            "La struttura dei costi",
+            "Il grado di espansione internazionale",
+            "La rischiosità del portafoglio"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Le risorse aziendali sono i fattori/beni produttivi dell'azienda, raggruppabili nelle seguenti categorie:",
+        "options": [
+            "Risorse dinamiche, strategiche, organizzative",
+            "Materie prime, semilavorati, impianti, servizi",
+            "Risorse fisiche, risorse finanziarie, risorse umane, risorse immateriali"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Le economie di scopo si verificano:",
+        "options": [
+            "Se l'impresa produce quantità corrispondenti al punto minimo dei costi medi",
+            "Quando l'impresa raggiunge gli obiettivi economici, sociali e ambientali che si era prefissata",
+            "Quando l'impresa ottiene risparmi dalla produzione/commercializzazione congiunta di beni/servizi diversi"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "In un settore in cui vi sono esternalità di rete:",
+        "options": [
+            "Normalmente il first mover cattura il vantaggio competitivo e lo mantiene nel lungo periodo",
+            "Lo Stato o la Pubblica Amministrazione applicano tasse/imposte specifiche al fine di correggerne l'effetto",
+            "È conveniente entrare quando i prodotti/servizi sono noti e la base clienti è ampia"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "La diversificazione concentrica:",
+        "options": [
+            "Prevede l'ingresso dell'impresa in settori che hanno delle complementarità tecnologiche o commerciali con il business originario",
+            "Riguarda l'entrata in settori che non hanno alcun collegamento con il core business dell'impresa",
+            "Si realizza quando l'impresa sceglie di servire esclusivamente uno specifico segmento di mercato"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il successo di Tokyo Disneyland:",
+        "options": [
+            "È legato all'evoluzione del tasso di cambio e al potere negoziale della Disney rispetto ai fornitori giapponesi",
+            "È il frutto di un investimento diretto realizzato in Giappone da Disney",
+            "È il risultato di un'alleanza strategica tra la società Disney e la Oriental Land Company"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Una Joint Venture:",
+        "options": [
+            "È una forma di alleanza strategica di tipo contrattuale",
+            "È un progetto congiunto per entrare in un business alternativo",
+            "È una forma di alleanza strategica che prevede la creazione di una nuova società"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La scelta di ingresso in un mercato estero richiede la valutazione di una serie di \"distanze\" tra il Paese di origine e quello di destinazione, tra cui:",
+        "options": [
+            "La distanza amministrativa e geografica",
+            "La distanza di prodotto e di mercato",
+            "La distanza nei processi produttivi e distributivi"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Nell'ambito di un processo di cambiamento, la fase di scongelamento implica:",
+        "options": [
+            "L'acquisizione della consapevolezza di un problema all'interno dell'organizzazione",
+            "Il finanziamento di nuovi investimenti necessari per il cambiamento",
+            "Lo scioglimento di alleanze strategiche o di accordi con determinati fornitori"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il modello delle 7S:",
+        "options": [
+            "Concerne il processo di allineamento organizzativo",
+            "Riguarda i processi di espansione internazionale",
+            "Attiene alla creazione di valore attraverso la diversificazione"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Nel 2018 Luxottica ha concluso un'operazione di eccezionale importanza:",
+        "options": [
+            "L'alleanza con Vogue",
+            "L'alleanza con Essilor",
+            "L'acquisizione di Ray-Ban"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "La strategia di sviluppo di Nike è stata incentrata prevalentemente su:",
+        "options": [
+            "Esternalizzazione",
+            "Integrazione verticale",
+            "Investimenti finanziari ad alto rischio"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "I principali rischi dell'integrazione verticale:",
+        "options": [
+            "Elevati costi fissi e riduzione dell'interdipendenza",
+            "Minor controllo sulle diverse attività e maggiori costi di internazionalizzazione",
+            "Perdita di flessibilità e di focalizzazione"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La blue ocean strategy si basa su:",
+        "options": [
+            "La value creation, ovvero la capacità dell'impresa di creare valore in maniera innovativa e differenziata",
+            "La cost innovation, ovvero la capacità dell'impresa di migliorare i processi riducendo simultaneamente i costi",
+            "La value innovation, ovvero il perseguimento contemporaneo di cost leadership e differenziazione"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "L'analisi di portafoglio è volta a:",
+        "options": [
+            "Valutare il patrimonio di risorse e di competenze dell'impresa, in relazione alle strategie da attuare",
+            "Valutare la struttura di un gruppo di aree di business, il loro posizionamento competitivo e le prospettive di ciascuna di esse",
+            "Valutare la composizione e la performance degli investimenti finanziari dell'impresa"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Il \"time-to-market\":",
+        "options": [
+            "È il tempo che intercorre tra l'ideazione di un determinato prodotto e la sua effettiva commercializzazione",
+            "È il tempo che impiegano le imprese per diversificare le proprie attività in nuovi business",
+            "È il tempo di cui necessita la funzione R&S per ideare un'innovazione di prodotto"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Un'invenzione è:",
+        "options": [
+            "La creazione di qualcosa di unico sviluppato attraverso nuova conoscenza o la combinazione di conoscenze preesistenti",
+            "La commercializzazione di un nuovo prodotto/servizio o l'attualizzazione di un nuovo modello di business",
+            "Una scoperta scientifica rispetto ad un fenomeno o un concetto finora sconosciuto"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il ciclo di vita di un settore è determinato prevalentemente da:",
+        "options": [
+            "Vantaggio competitivo e livello concorrenziale",
+            "Concorrenza internazionale e livello delle barriere all'ingresso",
+            "Andamento della domanda e sviluppo dell'innovazione"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Le opzioni di sviluppo, nella matrice di Ansoff, sono:",
+        "options": [
+            "Diversificazione, concentrazione, sviluppo del prodotto, sviluppo del mercato",
+            "Riduzione ed eliminazione delle attività a scarso valore aggiunto, incremento o creazione di nuove attività ad alto potenziale",
+            "Differenziazione, efficienza nei costi, integrazione a monte o a valle"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Tra le 8S alla base di una strategia di diversificazione ritroviamo:",
+        "options": [
+            "Slack, synergies, system of innovation",
+            "Similar strategies, stopping competitors, stay even with technological change",
+            "Shared knowledge, spreading capital, slowing competitors"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La cost effective differentiation:",
+        "options": [
+            "È fondata sulla detenzione in via esclusiva di competenze chiave specifiche orientate all'efficienza",
+            "Consente di massimizzare il consumer surplus grazie al radicamento con la missione aziendale",
+            "Costruisce il vantaggio competitivo su una combinazione originale di attributi di costo e differenziazione, nell'ambito di un'innovazione di valore"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "È una B Corp:",
+        "options": [
+            "Barilla",
+            "Eataly",
+            "Patagonia"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Se in un settore vi sono elevati switching costs:",
+        "options": [
+            "Le quote di mercato tendono a stabilizzarsi",
+            "Il grado di rivalità tra le imprese è particolarmente elevato",
+            "Il fabbisogno finanziario delle imprese diminuisce"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Individuare l'affermazione errata, l'integrazione verticale può essere:",
+        "options": [
+            "A monte o a valle",
+            "Completa o parziale",
+            "Interna o esterna"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Secondo la Resource Based Theory:",
+        "options": [
+            "L'ambiente competitivo determina in buona misura la performance dell'impresa",
+            "L'impresa può acquisire risorse dall'esterno attraverso l'outsourcing e le alleanze strategiche",
+            "Le risorse e le competenze interne sono la fonte principale del vantaggio competitivo"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Il termine core competencies indica:",
+        "options": [
+            "Insieme delle risorse e competenze detenute dall'impresa",
+            "Asset intangibili (marchi, brevetti, segreti industriali)",
+            "Competenze aventi rilevanza strategica"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Unilever negli ultimi 20 anni ha seguito una strategia di:",
+        "options": [
+            "Diversificazione non correlata",
+            "Concentrazione",
+            "Razionalizzazione di un portafoglio correlato"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Il modello delle 5 forze competitive di Michael Porter:",
+        "options": [
+            "È un framework che analizza le motivazioni della redditività di un settore e l'intensità della concorrenza e comprende tre fonti di concorrenza orizzontale e 2 verticali",
+            "È un modello che individua i fattori chiave che portano al successo di un settore industriale (rivalità, condizione dei fattori, condizioni della domanda, settori correlati, ruolo del governo)",
+            "È un modello che prende in considerazione la rivalità, il potere contrattuale di clienti e fornitori, i prodotti complementari e la minaccia di nuovi entranti"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Le competenze dinamiche:",
+        "options": [
+            "Rappresentano la capacità dell'impresa di modificare e riconfigurare le competenze interne ed esterne per affrontare ambienti in rapida evoluzione",
+            "Si sviluppano soprattutto nelle organizzazioni che adottano un sistema di produzione sequenziale e compartimentato (over-the-wall)",
+            "Fanno riferimento alla routine organizzativa ed alla ripetitività delle operazioni"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "I T-shaped workers:",
+        "options": [
+            "Sono dipendenti con competenze ampie e trasversali che possono essere impiegati in diverse funzioni dell'azienda",
+            "Sono dipendenti che possiedono competenze molto specifiche relativamente a certe mansioni",
+            "Sono lavoratori sottopagati e sfruttati in Asia, Africa e America Latina"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Un'impresa di grandi dimensioni con una struttura organizzativa rigida:",
+        "options": [
+            "Avrà efficienza residuale minima",
+            "Avrà efficienza residuale massima",
+            "Non raggiunge la scala minima efficiente"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Le risorse intangibili:",
+        "options": [
+            "Rispetto alle risorse tangibili (risorse finanziarie, beni materiali), rappresentano spesso una quota maggiore del valore totale del patrimonio dell'impresa",
+            "Sono state oggetto di analisi economica per la prima volta negli anni '80, grazie agli studi dello studioso russo Zygmunt Bauman",
+            "Risultano poco visibili nei bilanci delle imprese, come le risorse umane"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "L'Efficienza Residuale:",
+        "options": [
+            "Corrisponde agli effetti di uno shock macroeconomico negativo (recessione) sui livelli di efficienza aziendali",
+            "È la parte di ricavo che permane al netto dei costi variabili, degli ammortamenti e degli oneri finanziari",
+            "Corrisponde al recupero dei costi derivante dall'eliminazione di risorse in eccesso"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "È un brand che persegue una strategia competitiva basata sulla differenziazione:",
+        "options": [
+            "Lidl",
+            "Louis Vuitton",
+            "Wind"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Cosa si intende per \"regime di appropriabilità\" di un'innovazione:",
+        "options": [
+            "La possibilità di utilizzare l'innovazione da parte di aziende terze secondo modalità contrattuali (es. licensing)",
+            "La modalità con la quale si distribuisce la redditività dell'innovazione tra gli attori coinvolti",
+            "La possibilità di brevettare l'innovazione"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "La strategia di mietitura è utilizzabile dalle imprese che operano in settori in declino, e consiste:",
+        "options": [
+            "Nella dismissione di tutti gli asset prima che il ciclo di vita del settore sia definitivamente declinato",
+            "Nel massimizzare il cash flow sulla base delle attività esistenti, senza fare nuovi investimenti",
+            "Nel tentativo di rilanciare il settore attraverso innovazioni radicali"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Una rielaborazione del modello delle 5 forze competitive introduce una sesta dimensione di analisi:",
+        "options": [
+            "Prodotti e servizi accessori",
+            "Prodotti complementari",
+            "Società globali diversificate"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "In quale caso è possibile affermare che l'impresa detiene un vantaggio competitivo sui concorrenti?",
+        "options": [
+            "Quando l'impresa riesce ad espandersi a livello internazionale, ottenendo risultati positivi",
+            "Quando, nel lungo periodo, l'impresa ottiene in maniera continuativa un livello di redditività superiore rispetto ai concorrenti",
+            "Quando l'impresa è in grado di produrre beni e/o servizi di alta qualità"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "I prodotti sostitutivi:",
+        "options": [
+            "Sono i prodotti in diretta concorrenza secondo i consumatori target",
+            "Soddisfano un medesimo bisogno utilizzando una tecnologia diversa",
+            "Eliminano e sostituiscono un prodotto dal mercato in virtù di un salto tecnologico"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Per gruppo strategico s'intende:",
+        "options": [
+            "Gruppo d'imprese che adotta strategie differenziate all'interno del gruppo stesso, i cui membri non sono in concorrenza tra loro",
+            "Gruppo d'imprese che adotta strategie relativamente omogenee all'interno del gruppo stesso, i cui membri sono in concorrenza tra loro",
+            "Gruppo d'imprese che adotta strategie identiche in diversi mercati geografici non in concorrenza diretta tra loro"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Secondo lo stakeholder approach:",
+        "options": [
+            "Le imprese debbono essere gestite principalmente a beneficio degli azionisti",
+            "Le imprese debbono essere gestite tenendo in considerazione gli interessi dei vari portatori di interesse",
+            "Le imprese debbono redigere il bilancio secondo criteri di veridicità e prudenza"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Il potere negoziale degli acquirenti dipende da diversi fattori, tra cui:",
+        "options": [
+            "Barriere all'entrata e all'uscita, minaccia credibile di integrazione a valle",
+            "Numerosità e dimensione degli acquirenti, minaccia credibile di integrazione a monte",
+            "Sensibilità al prezzo degli acquirenti, accesso ai canali di distribuzione"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "La segmentazione del mercato:",
+        "options": [
+            "Consiste nel raggruppamento dei consumatori sulla base di bisogni simili",
+            "Consente all'impresa di calibrare product offering mirate e specifiche",
+            "Entrambe le precedenti"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Il vantaggio competitivo:",
+        "options": [
+            "È una posizione di superiorità rispetto ai concorrenti riconosciuta come tale dagli acquirenti/consumatori e sostenibile nel tempo",
+            "Consiste nella capacità di offrire dei prodotti/servizi caratterizzati da qualità superiore rispetto ai concorrenti",
+            "È dovuto al possesso di un set di risorse più ampio rispetto alla concorrenza"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "È un framework analitico che consente di individuare opportunità e minacce dell'ambiente esterno nonché punti di forza e di debolezza:",
+        "options": [
+            "SWOT",
+            "VRIO",
+            "PESTLE"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "La quota di mercato relativa:",
+        "options": [
+            "È data dal rapporto tra la produzione dell'impresa e la produzione dell'intero settore",
+            "Si ricava dalla differenza tra il fatturato dell'impresa e il fatturato dell'impresa più debole nel settore",
+            "Misura il volume d'affari di un'impresa in relazione all'impresa leader di mercato"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Il brand dell'impresa, i brevetti ed i sistemi informativi:",
+        "options": [
+            "Sono risorse",
+            "Sono competenze",
+            "Sono elementi dell'attivo patrimoniale"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Quale tra le seguenti NON rientra tra le forze competitive originariamente identificate da Porter:",
+        "options": [
+            "Prodotti sostitutivi",
+            "Potere dei clienti",
+            "Prodotti complementari"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La catena del valore:",
+        "options": [
+            "Consente di calcolare il valore finanziario di un'impresa nelle sue componenti materiali e immateriali",
+            "Permette di confrontare le performance di imprese concorrenti all'interno di un dato settore",
+            "Permette di comprendere le fonti di generazione del valore a partire dalla scomposizione delle attività primarie e di supporto"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Si è sviluppata attraverso una strategia \"Blue ocean\":",
+        "options": [
+            "Red Bull",
+            "Ferrari",
+            "Prink"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Lo Strategic Canvas:",
+        "options": [
+            "Consiste nella valutazione degli elementi dell'offerta che compongono la value proposition",
+            "È uno strumento che consente di individuare benefici e rischi derivanti da un ampliamento del portafoglio prodotti",
+            "Viene utilizzato principalmente per studiare le strategie di penetrazione nel mercato"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Gli investimenti Greenfield prevedono:",
+        "options": [
+            "L'acquisizione di un'impresa globale già avviata",
+            "La costituzione di una società ex novo",
+            "L'acquisto di pacchetti azionari di imprese socialmente responsabili"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Il modello CAGE riguarda:",
+        "options": [
+            "Le gabbie competitive nei gruppi strategici",
+            "L'analisi del macroambiente (tecnologia, ambiente, società, economia)",
+            "Le distanze (culturali, amministrative, geografiche, economiche) tra i Paesi"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Le tre fasi del cambiamento strategico:",
+        "options": [
+            "Analisi, finanziamento, investimento",
+            "Scongelamento, cambiamento, ricongelamento",
+            "Negoziazione, reperimento di nuove risorse, dismissione"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Gli impatti ESG riguardano le dimensioni:",
+        "options": [
+            "Economica, sociale, Governance",
+            "Economica, strategica, gestionale",
+            "Ambientale, sociale, Governance"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La mappatura della catena di consumo consiste nel:",
+        "options": [
+            "Comprendere le motivazioni che spingono l'atto di acquisto e di consumo",
+            "Identificare le fasi di generazione del valore, da quelle primarie e quelle secondarie",
+            "Mappare l'intera esperienza del consumatore, prima durante e dopo il momento dell'acquisto"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La strategia di Marketing di Trenitalia Alta Velocità:",
+        "options": [
+            "Attribuisce un'elevata importanza all'ottimizzazione della customer experience lungo il customer journey",
+            "È fondamentalmente incentrata sulla leva della comunicazione pubblicitaria e sulle promozioni",
+            "Privilegia l'utilizzo di canali di distribuzione fisici per mantenere una relazione diretta con i consumatori"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Per valutare l'efficacia di una strategia di differenziazione:",
+        "options": [
+            "Si può calcolare il Net Promoter Score",
+            "È necessario rapportare i costi di marketing e comunicazione a quelli dei competitor",
+            "Occorre analizzare gli indicatori di bilancio (ROI, cash flow, fatturato)"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il CROWDSOURCING:",
+        "options": [
+            "Riguarda l'internalizzazione di attività ad alto valore aggiunto",
+            "Riguarda l'esternalizzazione di specifici compiti a individui o organizzazioni dotati di particolari competenze",
+            "Concerne la raccolta fondi attraverso una piattaforma digitale, allo scopo di finanziare un progetto sociale"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Le imprese verticalmente specializzate:",
+        "options": [
+            "Non adottano strategie blue ocean",
+            "Sono attive su un'unica linea di prodotto",
+            "Si occupano di una fase circoscritta della filiera"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La creazione del valore condiviso (CSV) prevede l'adozione di strategie, politiche, pratiche che:",
+        "options": [
+            "Hanno la capacità di creare valore per tutti gli attori della filiera: fornitori, partner, distributori, clienti",
+            "Vengono definite congiuntamente con i clienti, che si assicurano l'appropriazione di un'elevata quota di valore",
+            "Incrementano la competitività dell'impresa e contestualmente migliorano l'impatto sociale, ambientale ed economico"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Un mercato è detto contendibile:",
+        "options": [
+            "Se i clienti hanno elevato potere negoziale",
+            "Se tra le imprese che vi operano c'è elevata competizione",
+            "Se non vi sono particolari barriere all'ingresso"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La strategia di espansione internazionale di Apple nel mercato europeo è di tipo:",
+        "options": [
+            "Globale",
+            "Multidomestica",
+            "Transnazionale"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Nell'ambito di un'alleanza il rischio di hold-up si manifesta quando:",
+        "options": [
+            "Un'impresa crea intenzionalmente false aspettative sulle risorse che può apportare",
+            "Un'impresa tenta di sfruttare gli investimenti specifici effettuati dal partner",
+            "Un'impresa non riesce a fornire al partner il contributo originariamente stabilito"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Il modello del diamante nazionale di Porter:",
+        "options": [
+            "Analizza l'impatto dei fattori macroeconomici (crescita, occupazione, inflazione) sullo sviluppo imprenditoriale",
+            "Indaga le ragioni alla base del vantaggio competitivo di un Paese in determinati ambiti merceologici",
+            "È utilizzato per identificare i segmenti di mercato con disponibilità a pagare più elevata"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Una strategia multidomestica:",
+        "options": [
+            "È una strategia di diversificazione non correlata posta in essere da imprese di grandi dimensioni",
+            "È una strategia di espansione internazionale che prevede l'adattamento del sistema d'offerta nei Paesi target",
+            "È una strategia di outsourcing con cui l'impresa esternalizza attività di minor valore aggiunto"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Quando le imprese operanti in un settore realizzano ingenti profitti, normalmente attirano l'ingresso di nuove imprese. Quali tipi di barriere all'entrata potrebbero ostacolarle?",
+        "options": [
+            "Economie di scala, differenziazione del prodotto, imitazione delle innovazioni",
+            "Vantaggi assoluti di costo, accesso ai canali di distribuzione, disponibilità finanziarie",
+            "Barriere istituzionali e legali, diversificazione, elevata pressione fiscale"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "La concorrenza monopolistica:",
+        "options": [
+            "È una forma di mercato in cui operano molte imprese, fortemente differenziate",
+            "È una forma di mercato in cui operano poche imprese che offrono prodotti omogenei",
+            "È una forma di mercato in cui opera una sola impresa ma non vi sono barriere all'ingresso"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Le 3C dell'integrazione verticale:",
+        "options": [
+            "Competenze, coordinamento, controllo",
+            "Catena del valore, costi, clienti",
+            "Nessuna delle precedenti"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Nel modello della GE l'analisi del portafoglio business viene condotta sulla base di due variabili:",
+        "options": [
+            "Attrattività del mercato e competitività del business nel mercato",
+            "Core competencies e fattori chiave di successo nel business",
+            "Natura del vantaggio competitivo e stadio del ciclo di vita del prodotto"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il business di Luxottica:",
+        "options": [
+            "È fortemente disintegrato (esternalizzato)",
+            "È fortemente integrato",
+            "È fortemente concentrato"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Secondo l'approccio del job to be done:",
+        "options": [
+            "Il vantaggio competitivo si ottiene grazie alla focalizzazione della forza lavoro",
+            "L'impresa può incrementare la propria produttività motivando i lavoratori con incentivi",
+            "La vera concorrenza si gioca tra prodotti, anche eterogenei, che svolgono il medesimo lavoro"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "L'eccesso di hubris:",
+        "options": [
+            "È generato da slack organizzativo o da risorse sottoutilizzate",
+            "Descrive il comportamento di alcuni segmenti di consumatori a fronte del lancio di nuovi prodotti",
+            "È una delle cause di fallimento della strategia di diversificazione"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Si hanno diseconomie di scala:",
+        "options": [
+            "Se l'impresa produce al di là della scala minima efficiente",
+            "Se l'impresa realizza perdite di esercizio",
+            "Se l'impresa accumula risorse in eccesso o non riesce ad allocarle correttamente"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il Net Promoter Score si calcola nel modo seguente:",
+        "options": [
+            "NPS = % costi variabili − % costi legati alle attività di marketing",
+            "NPS = % ricavi totali dell'impresa − % ricavi derivanti da offerte promozionali",
+            "NPS = % promotori del prodotto − % detrattori del prodotto"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Nel caso Roche - Novartis:",
+        "options": [
+            "L'Agenzia Europea del Farmaco ha bloccato l'immissione in commercio di farmaci privi di tutela brevettuale",
+            "Le società hanno realizzato un'alleanza strategica per sviluppare nuovi prodotti farmaceutici",
+            "Le due case farmaceutiche sono state sanzionate dall'Antitrust per aver posto in essere un'intesa restrittiva della concorrenza"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Make or buy è un classico dilemma strategico per il management e corrisponde concettualmente a:",
+        "options": [
+            "La scelta tra l'outsourcing e l'integrazione verticale",
+            "La scelta tra leadership di costo o una strategia di differenziazione",
+            "La scelta di diversificare il proprio business"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Unilever con l'implementazione del Path to Grow ha:",
+        "options": [
+            "Abbandonato il modello transnazionale",
+            "Trasformato il portafoglio di prodotti aumentando il numero di brand in portfolio",
+            "Trasformato il portafoglio prodotti riducendo il numero di brand in portfolio"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La resource-based view:",
+        "options": [
+            "È una teoria che suggerisce di basare la costruzione del vantaggio competitivo sull'analisi delle risorse e delle competenze interne",
+            "È una teoria che suggerisce di basare sull'analisi delle competenze e delle priorità la costruzione del vantaggio competitivo",
+            "Nessuna delle precedenti"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Le strategie a livello corporate riguardano:",
+        "options": [
+            "In quali settori e mercati competere",
+            "Quali vantaggi costruire rispetto a quali concorrenti",
+            "Il coordinamento delle strategie di breve e di lungo periodo"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "La strategia di Nokia è stata:",
+        "options": [
+            "Diversificazione non correlata",
+            "Multidimensionale",
+            "Diversificazione correlata"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Cosa si intende per impresa ambidestra?",
+        "options": [
+            "Impresa capace di sfruttare le competenze esistenti e di esplorare nuove opportunità",
+            "Impresa che compete con product offering basate su tecnologie tradizionali e innovative",
+            "Impresa che basa la sua strategia sulla cost-effective differentiation"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "L'estensione internazionale delle attività dell'impresa (diversificazione geografica):",
+        "options": [
+            "È una decisione a livello business",
+            "Dipende dal mercato geografico di riferimento",
+            "È una decisione a livello corporate"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "A quali condizioni essere pionieri dell'innovazione può essere conveniente:",
+        "options": [
+            "Se l'innovatore dispone di ingenti risorse per finanziare le attività di ricerca e sviluppo",
+            "Se le risorse complementari hanno un forte impatto sullo sfruttamento dell'innovazione",
+            "Se l'impresa è in grado di influenzare la creazione di standard tecnici"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Cosa si intende per strategie duali:",
+        "options": [
+            "Strategie di sviluppo basate sull'integrazione verticale rivolta sia a monte che a valle",
+            "Strategie che consentono di gestire in maniera ottimale il business attuale e le nuove iniziative di sviluppo per il futuro",
+            "Strategie ambigue, che non delineano una rotta esclusiva ma preparano una strategia alternativa"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Nell'ambito dei processi evolutivi delle imprese multinazionali si riscontra l'emergere del modello transnazionale che è caratterizzato da:",
+        "options": [
+            "Centralizzazione di tutte le funzioni strategiche legate a innovazione, operation e marketing e adattamento locale solo per vendita e servizio",
+            "Ripensamento in chiave globale di tutti i processi e le funzioni aziendali",
+            "Costruzione di una rete integrata di risorse e di competenze diffuse nelle unità nazionali, con coordinamento strategico dall'headquarter per massimizzare le sinergie"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Gli approcci contingenti alla progettazione organizzativa:",
+        "options": [
+            "Sostengono che la struttura dell'impresa dipenda dalla strategia che persegue, dalle tecnologie che utilizza e dall'ambiente in cui opera",
+            "Consentono di superare le barriere istituzionali e legali",
+            "Affermano che la strategia dell'impresa dovrebbe adattarsi rapidamente ai mutamenti ambientali attraverso specifici progetti di azione"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "La strategia di Zara è sviluppata su:",
+        "options": [
+            "Integrazione verticale",
+            "Diversificazione",
+            "Differenziazione"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il brevetto è:",
+        "options": [
+            "Una capacità incorporata esclusiva",
+            "Una competenza",
+            "Una risorsa intangibile"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "In che anni c'è stato un grande utilizzo delle strategie di diversificazione:",
+        "options": [
+            "Dal 2000 ad oggi",
+            "Dagli anni '80 al 2000",
+            "Dagli anni '50 agli '80"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Quali sono le variabili del ciclo di vita del settore:",
+        "options": [
+            "Sviluppo della domanda",
+            "Produzione e diffusione della conoscenza",
+            "Entrambe le precedenti"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Come si arriva a ottenere la leadership di costo:",
+        "options": [
+            "Economie di scopo, progettazione dei prodotti",
+            "Economie di scala, reingegnerizzazione dei processi",
+            "Economie di scala, di scopo, di apprendimento, di esperienza, proprietà intellettuale, nuovo modello di business, efficienza residuale"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Nell'analisi settoriale, secondo il criterio di sostituzione, il mercato di riferimento è:",
+        "options": [
+            "Dal lato della domanda",
+            "Dal lato dell'offerta",
+            "Entrambe le precedenti"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La sostenibilità economica:",
+        "options": [
+            "È alla base del Modello di Sviluppo Sostenibile",
+            "Si riferisce a pratiche manageriali che supportano nel lungo termine la crescita senza impatto negativo su aspetti ambientali e sociali",
+            "Entrambe le precedenti"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La CSR diventa strategica quando:",
+        "options": [
+            "È basata sulla customer satisfaction di lungo periodo",
+            "Concerne aspetti sia economici che sociali",
+            "Si basa sull'identificazione e sul perseguimento di interessi sovrapposti e coincidenti tra la società e l'impresa"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Le organizzazioni di tipo multidivisionale:",
+        "options": [
+            "Vengono realizzate dalle grandi corporation americane nei primi anni '70",
+            "Si sviluppano a partire dagli anni '20 con l'obiettivo di andare incontro alle esigenze di decentramento, flessibilità e reattività",
+            "Nascono negli anni '50 con l'obiettivo principale di favorire l'incremento dell'efficienza produttiva"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Tra le soluzioni organizzative finalizzate a favorire lo sviluppo di nuovi prodotti e lo sfruttamento di nuove tecnologie troviamo:",
+        "options": [
+            "Business innovation angels, Acquisizione delle innovazioni, Team focalizzati",
+            "Gruppi interfunzionali, Product champions, Innovazione aperta",
+            "Process innovation champions, Incubatori aziendali, Connect and develop teams"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "La strategia di business:",
+        "options": [
+            "È volta a definire il modo di competere all'interno di un determinato settore o mercato",
+            "Viene sintetizzata dalla mission, contemplando le 5 P",
+            "È finalizzata a definire in quali business l'impresa intende operare"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "È un brand che persegue una strategia competitiva basata sulla leadership di costo:",
+        "options": [
+            "Ben & Jerry",
+            "Vodafone",
+            "Skoda"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Quali sono le dimensioni della matrice BCG?",
+        "options": [
+            "Profitto e indebitamento",
+            "Crescita e quota di mercato relativa",
+            "Potere di mercato ed elasticità della domanda"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Quali variabili sono normalmente utilizzate per determinare i confini del mercato di riferimento?",
+        "options": [
+            "Variabili socio-psicografiche, demografiche e comportamentali",
+            "Potere contrattuale degli acquirenti, dei fornitori e grado di apertura dei mercati",
+            "Variabile merceologica (sostituibilità del prodotto) e variabile geografica"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La strategia di McDonald's sui mercati mondiali è definibile come:",
+        "options": [
+            "Multidomestica",
+            "Transnazionale (o Glocale)",
+            "Mondiale"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Il business process reengineering:",
+        "options": [
+            "Riguarda la fissazione a fini commerciali dei processi di industrializzazione del prodotto",
+            "Consiste nel ripensamento e nella riconfigurazione dei processi aziendali con l'obiettivo di migliorarne l'efficienza ed efficacia",
+            "È un approccio alla progettazione di prodotto teso a facilitare il processo produttivo"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Secondo l'approccio basato sullo strategic fit:",
+        "options": [
+            "L'impresa persegue congiuntamente obiettivi di costo e di differenziazione",
+            "L'impresa deve reperire le risorse e coordinarle meglio di quanto riescano a fare gli altri",
+            "La strategia scaturisce dal migliore adattamento tra opportunità e minacce dell'ambiente e punti di forza e di debolezza dell'impresa"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "L'arena competitiva:",
+        "options": [
+            "Ricorda il set di risorse e competenze per l'ottenimento del vantaggio competitivo",
+            "Comprende tutte le imprese che competono per soddisfare il medesimo bisogno di un gruppo di clienti",
+            "Consiste nell'attuazione di mercato nel quale opera l'impresa"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Se i prodotti A e B NON sono tra loro sostituti:",
+        "options": [
+            "Un aumento del prezzo di A provoca un aumento delle quantità vendute di B",
+            "La diminuzione del prezzo di A porta ad una diminuzione del prezzo di B",
+            "Nessuna delle precedenti"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Nei mercati winner-takes-all:",
+        "options": [
+            "Il grado di concentrazione del settore tende a diminuire",
+            "La struttura di mercato tende verso l'oligopolio",
+            "Possono affermarsi degli standard"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Shanzai è un neologismo che significa \"falso\" usato per descrivere i produttori cinesi di cellulari:",
+        "options": [
+            "Produttori cinesi minori che imitano brand noti",
+            "Samsung"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il successo di Asus:",
+        "options": [
+            "È legato ad una strategia di specializzazione e di integrazione verticale",
+            "È legato ad una strategia di differenziazione e di diversificazione",
+            "È legato ad una blue ocean strategy"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Un'impresa può offrire gratuitamente la versione base di un prodotto e, una volta diffuso, la versione premium a pagamento:",
+        "options": [
+            "Si tratta di una strategia del tipo third-party pay",
+            "Si tratta di una strategia Freemium",
+            "Si tratta di una strategia di conversione"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "La Green Economy:",
+        "options": [
+            "È un sistema di attività economiche capace di generare benessere a lungo termine per gli individui e la società",
+            "Comprende le attività economiche che utilizzano fonti rinnovabili senza impatto sulle emissioni di CO₂",
+            "Riguarda le attività economiche che si basano sull'approccio delle 3 R: riduzione, riutilizzo e riciclaggio"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Il Reporting Non Finanziario:",
+        "options": [
+            "Deve essere fatto secondo gli standard GRI",
+            "In UE è obbligatorio per una definita tipologia di imprese (>500 dipendenti, >40 mln di fatturato o >20 mln patrimonio)",
+            "È relativo alle dimensioni dell'impatto ambientale dell'impresa"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Se un'impresa opera da monopolista in un mercato \"contendibile\":",
+        "options": [
+            "È possibile che realizzi profitti inferiori rispetto ai profitti di monopolio",
+            "Opera in un settore caratterizzato da un regime di appropriabilità forte",
+            "È soggetta al potere contrattuale di acquirenti e fornitori"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il Green New Deal europeo:",
+        "options": [
+            "Include fondi destinati agli Stati Membri per ridurre le emissioni, ma non è giuridicamente vincolante",
+            "Obbliga banche, hedge fund e intermediari a finanziare le imprese che investono sulla sostenibilità",
+            "Nessuna delle precedenti"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Wind-Tre offre attualmente servizi di connessione, energia e assicurazioni. È un esempio di:",
+        "options": [
+            "Differenziazione",
+            "Diversificazione",
+            "Efficienza di gestione"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Le economie di scala possono costituire una barriera all'ingresso perché:",
+        "options": [
+            "Richiedono ingenti investimenti ai nuovi entranti per raggiungere i medesimi costi unitari degli incumbent",
+            "Consentono alle imprese già attive di diversificare la produzione diminuendo i costi unitari",
+            "Per essere superate, richiedono ai nuovi entranti lo sviluppo di innovazioni di tipo \"disruptive\""
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "L'impresa che sceglie una strategia multidomestica per la propria crescita internazionale:",
+        "options": [
+            "Tenderà a replicare alcune divisioni nei vari Paesi target",
+            "Tenderà ad accentrare la propria struttura organizzativa",
+            "Tenderà a scegliere l'esportazione come principale modalità d'ingresso"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Petrolio, automobili e semiconduttori sono esempi di settori:",
+        "options": [
+            "Globali",
+            "Multidomestici",
+            "Protetti"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Un'efficace attuazione della strategia richiede l'allineamento di diversi elementi (7S), tra cui:",
+        "options": [
+            "Sistemi informativi e organizzazione",
+            "Skills e Supply chain",
+            "Strategia e valori condivisi"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "L'impresa, normalmente, tende a internalizzare (make):",
+        "options": [
+            "Input che hanno un'interdipendenza modulare con il resto della catena produttiva",
+            "Beni facilmente reperibili sul mercato",
+            "Nessuna delle precedenti"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Il vantaggio di costo ha alla base diverse possibili fonti, tra cui:",
+        "options": [
+            "Economie di apprendimento, input a basso costo, accesso ai canali distributivi",
+            "Economie di scala e di scopo, efficienza residuale, proprietà intellettuale",
+            "Economie di scala e di esperienza, outsourcing, internazionalizzazione"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Il franchising e il licensing:",
+        "options": [
+            "Sono delle buone opzioni per l'internazionalizzazione nel caso di possesso di un forte marchio o tecnologia",
+            "Consentono di sfruttare i diritti brevettuali in modo estensivo",
+            "Sono delle strategie di sviluppo di diversificazione non concentrica"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Gli studi sulla strategia, storicamente:",
+        "options": [
+            "Hanno origine in campo militare",
+            "Si sono sviluppati negli Stati Uniti durante la prima metà del '900",
+            "Nascono con l'Information and Communication Technology"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Le alleanze strategiche possono assumere varie forme:",
+        "options": [
+            "Alleanze contrattuali, equity, joint ventures",
+            "Accordi non contrattuali, equity, licensing",
+            "Equity alliances, joint ventures, franchising"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Le imprese che operano nei mercati a più versanti spesso utilizzano un business model basato su:",
+        "options": [
+            "Una strategia third-party pay",
+            "Una strategia di diversificazione",
+            "Una strategia di mietitura"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il vantaggio competitivo sostenibile è basato su:",
+        "options": [
+            "Una strategia fortemente radicata agli aspetti valoriali",
+            "Risorse e competenze di valore, rare, difficilmente imitabili",
+            "Leadership di costo ottenuta grazie a: economie di esperienza, di scala e di scopo, input a basso costo, reingegnerizzazione dei processi"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "A fronte di un'acquisizione tra le strategie di integrazione si annoverano:",
+        "options": [
+            "Bury, Bolt on",
+            "Build, Due Diligence",
+            "Blend, Buy"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Il B impact assessment:",
+        "options": [
+            "È uno strumento di analisi finanziaria per il calcolo delle opzioni reali",
+            "Serve a valutare asset intangibili nel bilancio d'esercizio",
+            "Consente di valutare la performance economica, sociale e ambientale dell'impresa"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Secondo Porter l'impresa si trova in una situazione di cosiddetto \"stuck in the middle\" quando:",
+        "options": [
+            "Sia i fornitori che i clienti detengono elevato potere negoziale e comprimono i margini dell'impresa",
+            "L'impresa ha diversificato eccessivamente il proprio portafoglio prodotti perdendo di vista il core business",
+            "L'impresa non persegue chiaramente né una strategia di differenziazione né di cost leadership"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Nell'ambito del modello VRIO, il concetto di \"path dependency\" riguarda:",
+        "options": [
+            "La difficoltà per i competitor di replicare risorse e competenze firm specific",
+            "La necessità di investimenti continui in attività di R&D per mantenere il vantaggio competitivo",
+            "Nessuna delle precedenti"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Nell'ambito delle strategie internazionali, un'elevata incidenza dei costi di manodopera sulle vendite:",
+        "options": [
+            "Può indurre l'impresa ad adottare una strategia multidomestica",
+            "Può indurre l'impresa ad adottare una strategia globale",
+            "Può indurre l'impresa ad adottare una strategia di arbitraggio"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Il caso Disney - Oriental Land Company riguarda:",
+        "options": [
+            "La realizzazione di un'alleanza strategica per lo sviluppo di nuovi film e prodotti audiovisivi",
+            "La realizzazione di una partnership volta all'apertura di un nuovo parco a tema",
+            "Un'operazione di concentrazione tra le due società volta a ridurre i costi operativi"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Le Benefit Corporation:",
+        "options": [
+            "Sono imprese senza fini di lucro che si propongono di raggiungere soprattutto obiettivi sociali e ambientali",
+            "Sono giuridicamente assimilabili ad organizzazioni non governative",
+            "Sono imprese orientate al profitto, che tuttavia perseguono anche obiettivi sociali e/o ambientali"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Tra le variabili alla base della rappresentazione del quadro strategico (strategic canvas):",
+        "options": [
+            "Qualità del prodotto/servizio",
+            "Economie di scala",
+            "Entrambe le precedenti"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Individuare l'affermazione corretta circa le alleanze strategiche:",
+        "options": [
+            "Possono coinvolgere imprese collocate in diversi stadi della filiera produttiva",
+            "Non prevedono partecipazioni azionarie tra le imprese partner",
+            "Spesso non raggiungono i propri scopi a causa di hold-up e/o misrepresentation"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "La Global Reporting Initiative (GRI):",
+        "options": [
+            "È una tecnica di analisi finanziaria adottata per stimare il valore complessivo degli asset dell'impresa",
+            "È un ente internazionale che definisce standard e linee guida per la rendicontazione del bilancio sociale",
+            "È uno strumento contabile utile per la redazione del bilancio di imprese multinazionali"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Il percorso di sviluppo internazionale di Eataly si è realizzato tramite una strategia:",
+        "options": [
+            "Globale",
+            "Multidomestica",
+            "G-locale"
+        ],
+        "correctIndex": 2
+    }
+]
