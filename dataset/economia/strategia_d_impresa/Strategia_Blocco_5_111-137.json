@@ -1,0 +1,245 @@
+[
+  {
+    "question": "Il Net Promoter Score si calcola nel modo seguente:",
+    "options": [
+      "NPS = % costi variabili − % costi legati alle attività di marketing",
+      "NPS = % ricavi totali dell'impresa − % ricavi derivanti da offerte promozionali",
+      "NPS = % promotori del prodotto − % detrattori del prodotto"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Nel caso Roche - Novartis:",
+    "options": [
+      "L'Agenzia Europea del Farmaco ha bloccato l'immissione in commercio di farmaci privi di tutela brevettuale",
+      "Le società hanno realizzato un'alleanza strategica per sviluppare nuovi prodotti farmaceutici",
+      "Le due case farmaceutiche sono state sanzionate dall'Antitrust per aver posto in essere un'intesa restrittiva della concorrenza"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Make or buy è un classico dilemma strategico per il management e corrisponde concettualmente a:",
+    "options": [
+      "La scelta tra l'outsourcing e l'integrazione verticale",
+      "La scelta tra leadership di costo o una strategia di differenziazione",
+      "La scelta di diversificare il proprio business"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Unilever con l'implementazione del Path to Grow ha:",
+    "options": [
+      "Abbandonato il modello transnazionale",
+      "Trasformato il portafoglio di prodotti aumentando il numero di brand in portfolio",
+      "Trasformato il portafoglio prodotti riducendo il numero di brand in portfolio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "La resource-based view:",
+    "options": [
+      "È una teoria che suggerisce di basare la costruzione del vantaggio competitivo sull'analisi delle risorse e delle competenze interne",
+      "È una teoria che suggerisce di basare sull'analisi delle competenze e delle priorità la costruzione del vantaggio competitivo",
+      "Nessuna delle precedenti"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Le strategie a livello corporate riguardano:",
+    "options": [
+      "In quali settori e mercati competere",
+      "Quali vantaggi costruire rispetto a quali concorrenti",
+      "Il coordinamento delle strategie di breve e di lungo periodo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "La strategia di Nokia è stata:",
+    "options": [
+      "Diversificazione non correlata",
+      "Multidimensionale",
+      "Diversificazione correlata"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Cosa si intende per impresa ambidestra?",
+    "options": [
+      "Impresa capace di sfruttare le competenze esistenti e di esplorare nuove opportunità",
+      "Impresa che compete con product offering basate su tecnologie tradizionali e innovative",
+      "Impresa che basa la sua strategia sulla cost-effective differentiation"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "L'estensione internazionale delle attività dell'impresa (diversificazione geografica):",
+    "options": [
+      "È una decisione a livello business",
+      "Dipende dal mercato geografico di riferimento",
+      "È una decisione a livello corporate"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "A quali condizioni essere pionieri dell'innovazione può essere conveniente:",
+    "options": [
+      "Se l'innovatore dispone di ingenti risorse per finanziare le attività di ricerca e sviluppo",
+      "Se le risorse complementari hanno un forte impatto sullo sfruttamento dell'innovazione",
+      "Se l'impresa è in grado di influenzare la creazione di standard tecnici"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Cosa si intende per strategie duali:",
+    "options": [
+      "Strategie di sviluppo basate sull'integrazione verticale rivolta sia a monte che a valle",
+      "Strategie che consentono di gestire in maniera ottimale il business attuale e le nuove iniziative di sviluppo per il futuro",
+      "Strategie ambigue, che non delineano una rotta esclusiva ma preparano una strategia alternativa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Nell'ambito dei processi evolutivi delle imprese multinazionali si riscontra l'emergere del modello transnazionale che è caratterizzato da:",
+    "options": [
+      "Centralizzazione di tutte le funzioni strategiche legate a innovazione, operation e marketing e adattamento locale solo per vendita e servizio",
+      "Ripensamento in chiave globale di tutti i processi e le funzioni aziendali",
+      "Costruzione di una rete integrata di risorse e di competenze diffuse nelle unità nazionali, con coordinamento strategico dall'headquarter per massimizzare le sinergie"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Gli approcci contingenti alla progettazione organizzativa:",
+    "options": [
+      "Sostengono che la struttura dell'impresa dipenda dalla strategia che persegue, dalle tecnologie che utilizza e dall'ambiente in cui opera",
+      "Consentono di superare le barriere istituzionali e legali",
+      "Affermano che la strategia dell'impresa dovrebbe adattarsi rapidamente ai mutamenti ambientali attraverso specifici progetti di azione"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "La strategia di Zara è sviluppata su:",
+    "options": [
+      "Integrazione verticale",
+      "Diversificazione",
+      "Differenziazione"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Il brevetto è:",
+    "options": [
+      "Una capacità incorporata esclusiva",
+      "Una competenza",
+      "Una risorsa intangibile"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "In che anni c'è stato un grande utilizzo delle strategie di diversificazione:",
+    "options": [
+      "Dal 2000 ad oggi",
+      "Dagli anni '80 al 2000",
+      "Dagli anni '50 agli '80"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quali sono le variabili del ciclo di vita del settore:",
+    "options": [
+      "Sviluppo della domanda",
+      "Produzione e diffusione della conoscenza",
+      "Entrambe le precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Come si arriva a ottenere la leadership di costo:",
+    "options": [
+      "Economie di scopo, progettazione dei prodotti",
+      "Economie di scala, reingegnerizzazione dei processi",
+      "Economie di scala, di scopo, di apprendimento, di esperienza, proprietà intellettuale, nuovo modello di business, efficienza residuale"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Nell'analisi settoriale, secondo il criterio di sostituzione, il mercato di riferimento è:",
+    "options": [
+      "Dal lato della domanda",
+      "Dal lato dell'offerta",
+      "Entrambe le precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "La sostenibilità economica:",
+    "options": [
+      "È alla base del Modello di Sviluppo Sostenibile",
+      "Si riferisce a pratiche manageriali che supportano nel lungo termine la crescita senza impatto negativo su aspetti ambientali e sociali",
+      "Entrambe le precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "La CSR diventa strategica quando:",
+    "options": [
+      "È basata sulla customer satisfaction di lungo periodo",
+      "Concerne aspetti sia economici che sociali",
+      "Si basa sull'identificazione e sul perseguimento di interessi sovrapposti e coincidenti tra la società e l'impresa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Le organizzazioni di tipo multidivisionale:",
+    "options": [
+      "Vengono realizzate dalle grandi corporation americane nei primi anni '70",
+      "Si sviluppano a partire dagli anni '20 con l'obiettivo di andare incontro alle esigenze di decentramento, flessibilità e reattività",
+      "Nascono negli anni '50 con l'obiettivo principale di favorire l'incremento dell'efficienza produttiva"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Tra le soluzioni organizzative finalizzate a favorire lo sviluppo di nuovi prodotti e lo sfruttamento di nuove tecnologie troviamo:",
+    "options": [
+      "Business innovation angels, Acquisizione delle innovazioni, Team focalizzati",
+      "Gruppi interfunzionali, Product champions, Innovazione aperta",
+      "Process innovation champions, Incubatori aziendali, Connect and develop teams"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "La strategia di business:",
+    "options": [
+      "È volta a definire il modo di competere all'interno di un determinato settore o mercato",
+      "Viene sintetizzata dalla mission, contemplando le 5 P",
+      "È finalizzata a definire in quali business l'impresa intende operare"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "È un brand che persegue una strategia competitiva basata sulla leadership di costo:",
+    "options": [
+      "Ben & Jerry",
+      "Vodafone",
+      "Skoda"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quali sono le dimensioni della matrice BCG?",
+    "options": [
+      "Profitto e indebitamento",
+      "Crescita e quota di mercato relativa",
+      "Potere di mercato ed elasticità della domanda"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quali variabili sono normalmente utilizzate per determinare i confini del mercato di riferimento?",
+    "options": [
+      "Variabili socio-psicografiche, demografiche e comportamentali",
+      "Potere contrattuale degli acquirenti, dei fornitori e grado di apertura dei mercati",
+      "Variabile merceologica (sostituibilità del prodotto) e variabile geografica"
+    ],
+    "correctIndex": 2
+  }
+]

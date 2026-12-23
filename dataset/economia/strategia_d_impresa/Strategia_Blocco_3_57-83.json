@@ -1,140 +1,5 @@
 [
   {
-    "question": "Il successo di Tokyo Disneyland:",
-    "options": [
-      "È legato all'evoluzione del tasso di cambio e al potere negoziale della Disney rispetto ai fornitori giapponesi",
-      "È il frutto di un investimento diretto realizzato in Giappone da Disney",
-      "È il risultato di un'alleanza strategica tra la società Disney e la Oriental Land Company"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "question": "Una Joint Venture:",
-    "options": [
-      "È una forma di alleanza strategica di tipo contrattuale",
-      "È un progetto congiunto per entrare in un business alternativo",
-      "È una forma di alleanza strategica che prevede la creazione di una nuova società"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "question": "La scelta di ingresso in un mercato estero richiede la valutazione di una serie di \"distanze\" tra il Paese di origine e quello di destinazione, tra cui:",
-    "options": [
-      "La distanza amministrativa e geografica",
-      "La distanza di prodotto e di mercato",
-      "La distanza nei processi produttivi e distributivi"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "question": "Nell'ambito di un processo di cambiamento, la fase di scongelamento implica:",
-    "options": [
-      "L'acquisizione della consapevolezza di un problema all'interno dell'organizzazione",
-      "Il finanziamento di nuovi investimenti necessari per il cambiamento",
-      "Lo scioglimento di alleanze strategiche o di accordi con determinati fornitori"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "question": "Il modello delle 7S:",
-    "options": [
-      "Concerne il processo di allineamento organizzativo",
-      "Riguarda i processi di espansione internazionale",
-      "Attiene alla creazione di valore attraverso la diversificazione"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "question": "Nel 2018 Luxottica ha concluso un'operazione di eccezionale importanza:",
-    "options": [
-      "L'alleanza con Vogue",
-      "L'alleanza con Essilor",
-      "L'acquisizione di Ray-Ban"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "question": "La strategia di sviluppo di Nike è stata incentrata prevalentemente su:",
-    "options": [
-      "Esternalizzazione",
-      "Integrazione verticale",
-      "Investimenti finanziari ad alto rischio"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "question": "I principali rischi dell'integrazione verticale:",
-    "options": [
-      "Elevati costi fissi e riduzione dell'interdipendenza",
-      "Minor controllo sulle diverse attività e maggiori costi di internazionalizzazione",
-      "Perdita di flessibilità e di focalizzazione"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "question": "La blue ocean strategy si basa su:",
-    "options": [
-      "La value creation, ovvero la capacità dell'impresa di creare valore in maniera innovativa e differenziata",
-      "La cost innovation, ovvero la capacità dell'impresa di migliorare i processi riducendo simultaneamente i costi",
-      "La value innovation, ovvero il perseguimento contemporaneo di cost leadership e differenziazione"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "question": "L'analisi di portafoglio è volta a:",
-    "options": [
-      "Valutare il patrimonio di risorse e di competenze dell'impresa, in relazione alle strategie da attuare",
-      "Valutare la struttura di un gruppo di aree di business, il loro posizionamento competitivo e le prospettive di ciascuna di esse",
-      "Valutare la composizione e la performance degli investimenti finanziari dell'impresa"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "question": "Il \"time-to-market\":",
-    "options": [
-      "È il tempo che intercorre tra l'ideazione di un determinato prodotto e la sua effettiva commercializzazione",
-      "È il tempo che impiegano le imprese per diversificare le proprie attività in nuovi business",
-      "È il tempo di cui necessita la funzione R&S per ideare un'innovazione di prodotto"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "question": "Un'invenzione è:",
-    "options": [
-      "La creazione di qualcosa di unico sviluppato attraverso nuova conoscenza o la combinazione di conoscenze preesistenti",
-      "La commercializzazione di un nuovo prodotto/servizio o l'attualizzazione di un nuovo modello di business",
-      "Una scoperta scientifica rispetto ad un fenomeno o un concetto finora sconosciuto"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "question": "Il ciclo di vita di un settore è determinato prevalentemente da:",
-    "options": [
-      "Vantaggio competitivo e livello concorrenziale",
-      "Concorrenza internazionale e livello delle barriere all'ingresso",
-      "Andamento della domanda e sviluppo dell'innovazione"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "question": "Le opzioni di sviluppo, nella matrice di Ansoff, sono:",
-    "options": [
-      "Diversificazione, concentrazione, sviluppo del prodotto, sviluppo del mercato",
-      "Riduzione ed eliminazione delle attività a scarso valore aggiunto, incremento o creazione di nuove attività ad alto potenziale",
-      "Differenziazione, efficienza nei costi, integrazione a monte o a valle"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "question": "Tra le 8S alla base di una strategia di diversificazione ritroviamo:",
-    "options": [
-      "Slack, synergies, system of innovation",
-      "Similar strategies, stopping competitors, stay even with technological change",
-      "Shared knowledge, spreading capital, slowing competitors"
-    ],
-    "correctIndex": 2
-  },
-  {
     "question": "La cost effective differentiation:",
     "options": [
       "È fondata sulla detenzione in via esclusiva di competenze chiave specifiche orientate all'efficienza",
@@ -367,5 +232,14 @@
       "Misura il volume d'affari di un'impresa in relazione all'impresa leader di mercato"
     ],
     "correctIndex": 2
+  },
+  {
+    "question": "Il brand dell'impresa, i brevetti ed i sistemi informativi:",
+    "options": [
+      "Sono risorse",
+      "Sono competenze",
+      "Sono elementi dell'attivo patrimoniale"
+    ],
+    "correctIndex": 0
   }
 ]
