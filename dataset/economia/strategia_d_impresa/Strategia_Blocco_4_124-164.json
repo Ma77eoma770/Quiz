@@ -1,0 +1,370 @@
+[
+  {
+    "question": "La strategia di Zara è sviluppata su:",
+    "options": [
+      "Integrazione verticale",
+      "Diversificazione",
+      "Differenziazione"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Il brevetto è:",
+    "options": [
+      "Una capacità incorporata esclusiva",
+      "Una competenza",
+      "Una risorsa intangibile"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "In che anni c'è stato un grande utilizzo delle strategie di diversificazione:",
+    "options": [
+      "Dal 2000 ad oggi",
+      "Dagli anni '80 al 2000",
+      "Dagli anni '50 agli '80"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quali sono le variabili del ciclo di vita del settore:",
+    "options": [
+      "Sviluppo della domanda",
+      "Produzione e diffusione della conoscenza",
+      "Entrambe le precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Come si arriva a ottenere la leadership di costo:",
+    "options": [
+      "Economie di scopo, progettazione dei prodotti",
+      "Economie di scala, reingegnerizzazione dei processi",
+      "Economie di scala, di scopo, di apprendimento, di esperienza, proprietà intellettuale, nuovo modello di business, efficienza residuale"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Nell'analisi settoriale, secondo il criterio di sostituzione, il mercato di riferimento è:",
+    "options": [
+      "Dal lato della domanda",
+      "Dal lato dell'offerta",
+      "Entrambe le precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "La sostenibilità economica:",
+    "options": [
+      "È alla base del Modello di Sviluppo Sostenibile",
+      "Si riferisce a pratiche manageriali che supportano nel lungo termine la crescita senza impatto negativo su aspetti ambientali e sociali",
+      "Entrambe le precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "La CSR diventa strategica quando:",
+    "options": [
+      "È basata sulla customer satisfaction di lungo periodo",
+      "Concerne aspetti sia economici che sociali",
+      "Si basa sull'identificazione e sul perseguimento di interessi sovrapposti e coincidenti tra la società e l'impresa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Le organizzazioni di tipo multidivisionale:",
+    "options": [
+      "Vengono realizzate dalle grandi corporation americane nei primi anni '70",
+      "Si sviluppano a partire dagli anni '20 con l'obiettivo di andare incontro alle esigenze di decentramento, flessibilità e reattività",
+      "Nascono negli anni '50 con l'obiettivo principale di favorire l'incremento dell'efficienza produttiva"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Tra le soluzioni organizzative finalizzate a favorire lo sviluppo di nuovi prodotti e lo sfruttamento di nuove tecnologie troviamo:",
+    "options": [
+      "Business innovation angels, Acquisizione delle innovazioni, Team focalizzati",
+      "Gruppi interfunzionali, Product champions, Innovazione aperta",
+      "Process innovation champions, Incubatori aziendali, Connect and develop teams"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "La strategia di business:",
+    "options": [
+      "È volta a definire il modo di competere all'interno di un determinato settore o mercato",
+      "Viene sintetizzata dalla mission, contemplando le 5 P",
+      "È finalizzata a definire in quali business l'impresa intende operare"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "È un brand che persegue una strategia competitiva basata sulla leadership di costo:",
+    "options": [
+      "Ben & Jerry",
+      "Vodafone",
+      "Skoda"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quali sono le dimensioni della matrice BCG?",
+    "options": [
+      "Profitto e indebitamento",
+      "Crescita e quota di mercato relativa",
+      "Potere di mercato ed elasticità della domanda"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quali variabili sono normalmente utilizzate per determinare i confini del mercato di riferimento?",
+    "options": [
+      "Variabili socio-psicografiche, demografiche e comportamentali",
+      "Potere contrattuale degli acquirenti, dei fornitori e grado di apertura dei mercati",
+      "Variabile merceologica (sostituibilità del prodotto) e variabile geografica"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "La strategia di McDonald's sui mercati mondiali è definibile come:",
+    "options": [
+      "Multidomestica",
+      "Transnazionale (o Glocale)",
+      "Mondiale"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Il business process reengineering:",
+    "options": [
+      "Riguarda la fissazione a fini commerciali dei processi di industrializzazione del prodotto",
+      "Consiste nel ripensamento e nella riconfigurazione dei processi aziendali con l'obiettivo di migliorarne l'efficienza ed efficacia",
+      "È un approccio alla progettazione di prodotto teso a facilitare il processo produttivo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Secondo l'approccio basato sullo strategic fit:",
+    "options": [
+      "L'impresa persegue congiuntamente obiettivi di costo e di differenziazione",
+      "L'impresa deve reperire le risorse e coordinarle meglio di quanto riescano a fare gli altri",
+      "La strategia scaturisce dal migliore adattamento tra opportunità e minacce dell'ambiente e punti di forza e di debolezza dell'impresa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "L'arena competitiva:",
+    "options": [
+      "Ricorda il set di risorse e competenze per l'ottenimento del vantaggio competitivo",
+      "Comprende tutte le imprese che competono per soddisfare il medesimo bisogno di un gruppo di clienti",
+      "Consiste nell'attuazione di mercato nel quale opera l'impresa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Se i prodotti A e B NON sono tra loro sostituti:",
+    "options": [
+      "Un aumento del prezzo di A provoca un aumento delle quantità vendute di B",
+      "La diminuzione del prezzo di A porta ad una diminuzione del prezzo di B",
+      "Nessuna delle precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Nei mercati winner-takes-all:",
+    "options": [
+      "Il grado di concentrazione del settore tende a diminuire",
+      "La struttura di mercato tende verso l'oligopolio",
+      "Possono affermarsi degli standard"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Shanzai è un neologismo che significa \"falso\" usato per descrivere i produttori cinesi di cellulari:",
+    "options": [
+      "Produttori cinesi minori che imitano brand noti",
+      "Samsung"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Il successo di Asus:",
+    "options": [
+      "È legato ad una strategia di specializzazione e di integrazione verticale",
+      "È legato ad una strategia di differenziazione e di diversificazione",
+      "È legato ad una blue ocean strategy"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Un'impresa può offrire gratuitamente la versione base di un prodotto e, una volta diffuso, la versione premium a pagamento:",
+    "options": [
+      "Si tratta di una strategia del tipo third-party pay",
+      "Si tratta di una strategia Freemium",
+      "Si tratta di una strategia di conversione"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "La Green Economy:",
+    "options": [
+      "È un sistema di attività economiche capace di generare benessere a lungo termine per gli individui e la società",
+      "Comprende le attività economiche che utilizzano fonti rinnovabili senza impatto sulle emissioni di CO₂",
+      "Riguarda le attività economiche che si basano sull'approccio delle 3 R: riduzione, riutilizzo e riciclaggio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Il Reporting Non Finanziario:",
+    "options": [
+      "Deve essere fatto secondo gli standard GRI",
+      "In UE è obbligatorio per una definita tipologia di imprese (>500 dipendenti, >40 mln di fatturato o >20 mln patrimonio)",
+      "È relativo alle dimensioni dell'impatto ambientale dell'impresa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Se un'impresa opera da monopolista in un mercato \"contendibile\":",
+    "options": [
+      "È possibile che realizzi profitti inferiori rispetto ai profitti di monopolio",
+      "Opera in un settore caratterizzato da un regime di appropriabilità forte",
+      "È soggetta al potere contrattuale di acquirenti e fornitori"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Il Green New Deal europeo:",
+    "options": [
+      "Include fondi destinati agli Stati Membri per ridurre le emissioni, ma non è giuridicamente vincolante",
+      "Obbliga banche, hedge fund e intermediari a finanziare le imprese che investono sulla sostenibilità",
+      "Nessuna delle precedenti"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Wind-Tre offre attualmente servizi di connessione, energia e assicurazioni. È un esempio di:",
+    "options": [
+      "Differenziazione",
+      "Diversificazione",
+      "Efficienza di gestione"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Le economie di scala possono costituire una barriera all'ingresso perché:",
+    "options": [
+      "Richiedono ingenti investimenti ai nuovi entranti per raggiungere i medesimi costi unitari degli incumbent",
+      "Consentono alle imprese già attive di diversificare la produzione diminuendo i costi unitari",
+      "Per essere superate, richiedono ai nuovi entranti lo sviluppo di innovazioni di tipo \"disruptive\""
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "L'impresa che sceglie una strategia multidomestica per la propria crescita internazionale:",
+    "options": [
+      "Tenderà a replicare alcune divisioni nei vari Paesi target",
+      "Tenderà ad accentrare la propria struttura organizzativa",
+      "Tenderà a scegliere l'esportazione come principale modalità d'ingresso"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Petrolio, automobili e semiconduttori sono esempi di settori:",
+    "options": [
+      "Globali",
+      "Multidomestici",
+      "Protetti"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Un'efficace attuazione della strategia richiede l'allineamento di diversi elementi (7S), tra cui:",
+    "options": [
+      "Sistemi informativi e organizzazione",
+      "Skills e Supply chain",
+      "Strategia e valori condivisi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "L'impresa, normalmente, tende a internalizzare (make):",
+    "options": [
+      "Input che hanno un'interdipendenza modulare con il resto della catena produttiva",
+      "Beni facilmente reperibili sul mercato",
+      "Nessuna delle precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Il vantaggio di costo ha alla base diverse possibili fonti, tra cui:",
+    "options": [
+      "Economie di apprendimento, input a basso costo, accesso ai canali distributivi",
+      "Economie di scala e di scopo, efficienza residuale, proprietà intellettuale",
+      "Economie di scala e di esperienza, outsourcing, internazionalizzazione"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Il franchising e il licensing:",
+    "options": [
+      "Sono delle buone opzioni per l'internazionalizzazione nel caso di possesso di un forte marchio o tecnologia",
+      "Consentono di sfruttare i diritti brevettuali in modo estensivo",
+      "Sono delle strategie di sviluppo di diversificazione non concentrica"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Gli studi sulla strategia, storicamente:",
+    "options": [
+      "Hanno origine in campo militare",
+      "Si sono sviluppati negli Stati Uniti durante la prima metà del '900",
+      "Nascono con l'Information and Communication Technology"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Le alleanze strategiche possono assumere varie forme:",
+    "options": [
+      "Alleanze contrattuali, equity, joint ventures",
+      "Accordi non contrattuali, equity, licensing",
+      "Equity alliances, joint ventures, franchising"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Le imprese che operano nei mercati a più versanti spesso utilizzano un business model basato su:",
+    "options": [
+      "Una strategia third-party pay",
+      "Una strategia di diversificazione",
+      "Una strategia di mietitura"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Il vantaggio competitivo sostenibile è basato su:",
+    "options": [
+      "Una strategia fortemente radicata agli aspetti valoriali",
+      "Risorse e competenze di valore, rare, difficilmente imitabili",
+      "Leadership di costo ottenuta grazie a: economie di esperienza, di scala e di scopo, input a basso costo, reingegnerizzazione dei processi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "A fronte di un'acquisizione tra le strategie di integrazione si annoverano:",
+    "options": [
+      "Bury, Bolt on",
+      "Build, Due Diligence",
+      "Blend, Buy"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Il B impact assessment:",
+    "options": [
+      "È uno strumento di analisi finanziaria per il calcolo delle opzioni reali",
+      "Serve a valutare asset intangibili nel bilancio d'esercizio",
+      "Consente di valutare la performance economica, sociale e ambientale dell'impresa"
+    ],
+    "correctIndex": 2
+  }
+]

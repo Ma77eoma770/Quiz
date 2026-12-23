@@ -1,0 +1,83 @@
+[
+  {
+    "question": "Secondo Porter l'impresa si trova in una situazione di cosiddetto \"stuck in the middle\" quando:",
+    "options": [
+      "Sia i fornitori che i clienti detengono elevato potere negoziale e comprimono i margini dell'impresa",
+      "L'impresa ha diversificato eccessivamente il proprio portafoglio prodotti perdendo di vista il core business",
+      "L'impresa non persegue chiaramente né una strategia di differenziazione né di cost leadership"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Nell'ambito del modello VRIO, il concetto di \"path dependency\" riguarda:",
+    "options": [
+      "La difficoltà per i competitor di replicare risorse e competenze firm specific",
+      "La necessità di investimenti continui in attività di R&D per mantenere il vantaggio competitivo",
+      "Nessuna delle precedenti"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Nell'ambito delle strategie internazionali, un'elevata incidenza dei costi di manodopera sulle vendite:",
+    "options": [
+      "Può indurre l'impresa ad adottare una strategia multidomestica",
+      "Può indurre l'impresa ad adottare una strategia globale",
+      "Può indurre l'impresa ad adottare una strategia di arbitraggio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Il caso Disney - Oriental Land Company riguarda:",
+    "options": [
+      "La realizzazione di un'alleanza strategica per lo sviluppo di nuovi film e prodotti audiovisivi",
+      "La realizzazione di una partnership volta all'apertura di un nuovo parco a tema",
+      "Un'operazione di concentrazione tra le due società volta a ridurre i costi operativi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Le Benefit Corporation:",
+    "options": [
+      "Sono imprese senza fini di lucro che si propongono di raggiungere soprattutto obiettivi sociali e ambientali",
+      "Sono giuridicamente assimilabili ad organizzazioni non governative",
+      "Sono imprese orientate al profitto, che tuttavia perseguono anche obiettivi sociali e/o ambientali"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Tra le variabili alla base della rappresentazione del quadro strategico (strategic canvas):",
+    "options": [
+      "Qualità del prodotto/servizio",
+      "Economie di scala",
+      "Entrambe le precedenti"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Individuare l'affermazione corretta circa le alleanze strategiche:",
+    "options": [
+      "Possono coinvolgere imprese collocate in diversi stadi della filiera produttiva",
+      "Non prevedono partecipazioni azionarie tra le imprese partner",
+      "Spesso non raggiungono i propri scopi a causa di hold-up e/o misrepresentation"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "La Global Reporting Initiative (GRI):",
+    "options": [
+      "È una tecnica di analisi finanziaria adottata per stimare il valore complessivo degli asset dell'impresa",
+      "È un ente internazionale che definisce standard e linee guida per la rendicontazione del bilancio sociale",
+      "È uno strumento contabile utile per la redazione del bilancio di imprese multinazionali"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Il percorso di sviluppo internazionale di Eataly si è realizzato tramite una strategia:",
+    "options": [
+      "Globale",
+      "Multidomestica",
+      "G-locale"
+    ],
+    "correctIndex": 2
+  }
+]

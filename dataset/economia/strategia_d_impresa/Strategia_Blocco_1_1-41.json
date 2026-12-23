@@ -1,0 +1,371 @@
+[
+  {
+    "question": "La strategia d'impresa può essere definita come:",
+    "options": [
+      "Un piano volto a conseguire un vantaggio competitivo",
+      "La capacità di ottenere profitti superiori rispetto ai competitors nel lungo periodo",
+      "La missione dell'impresa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Definisce operativamente le attività di produzione, finanza e marketing necessarie per l'implementazione della strategia competitiva:",
+    "options": [
+      "Strategia a livello corporate",
+      "Strategia funzionale",
+      "Strategia a livello business"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "È una dimensione da valutare nell'ambito dell'analisi dell'ambiente generale:",
+    "options": [
+      "Prodotti sostitutivi",
+      "Concorrenti potenziali",
+      "Sviluppo tecnologico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Il modello VRIO:",
+    "options": [
+      "Indaga la sostenibilità del vantaggio competitivo",
+      "Consente di valutare la bontà degli investimenti finanziari di un'impresa",
+      "Basa sui segmenti attribuiti la creazione del vantaggio competitivo: valore, responsabilità, investimenti e organizzazione"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Il raggiungimento di economie di scala fa leva su alcune fonti:",
+    "options": [
+      "Ripartizione dei costi totali sul fatturato totale e reperimento di input sui mercati internazionali",
+      "Distribuzione di costi variabili sulle quantità prodotte e accesso ai canali distributivi",
+      "Ripartizione dei costi fissi su elevati volumi di produzione e specializzazione delle risorse e delle competenze"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "L'integrazione verticale a monte:",
+    "options": [
+      "Corrisponde all'internalizzazione di tutte le fasi in cui si articola il processo produttivo",
+      "Corrisponde all'internalizzazione delle fasi della catena del valore svolte dai fornitori",
+      "Corrisponde all'esternalizzazione delle attività poste a monte della filiera produttiva"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Il modello di business di Dell:",
+    "options": [
+      "Si basa su una rete di alleanze con diversi istituti di credito che nel tempo hanno finanziato numerosi progetti innovativi",
+      "È centrato nell'esternalizzazione delle attività a minor valore aggiunto",
+      "Fa leva sulla diversificazione non correlata"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quali sono le dimensioni del modello di Ansoff?",
+    "options": [
+      "Prodotti e mercati",
+      "Rischio e rendimento",
+      "Crescita del settore e quota di mercato"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "I principali rischi delle alleanze strategiche:",
+    "options": [
+      "Hold-up e misrepresentation",
+      "Coordinamento e flessibilità",
+      "Integrazione delle rispettive strategie tra le imprese partner"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Le alleanze di tipo contrattuale (non equity) possono riguardare:",
+    "options": [
+      "Joint ventures",
+      "Nessuna delle precedenti",
+      "Accordi di licenza e fornitura"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Una strategia globale prevede:",
+    "options": [
+      "La vendita di prodotti standardizzati in diversi Paesi",
+      "L'acquisto di input nei Paesi in cui essi hanno un basso costo",
+      "L'adattamento dei prodotti ai gusti ed alle esigenze dei mercati locali"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Il successo di Netflix nel mercato dell'home movie entertainment:",
+    "options": [
+      "È legato all'acquisizione di Blockbuster",
+      "È legato a innovazioni incrementali",
+      "È legato a innovazioni di rottura"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Nell'ambito del processo innovativo, un'innovazione è:",
+    "options": [
+      "La commercializzazione di un nuovo prodotto/servizio o l'attuazione di un nuovo modello di business",
+      "La creazione di qualcosa di unico sviluppato attraverso nuova conoscenza o la combinazione di conoscenze",
+      "Una scoperta scientifica rispetto ad un fenomeno o un concetto finora sconosciuto"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Una strategia di arbitraggio si realizza sfruttando le differenze:",
+    "options": [
+      "Relative al costo del capitale in diversi Paesi",
+      "Tra i costi di acquisto dei prodotti in diversi Paesi",
+      "Entrambe le precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "È un elemento del modello 7S:",
+    "options": [
+      "Staffing",
+      "Selection",
+      "Schedule"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "CSR (Corporate Social Responsibility) è:",
+    "options": [
+      "Il Corporate Strategy Report, ovvero il sistema di rendicontazione agli stakeholder dei risultati ottenuti",
+      "L'integrazione su base volontaria da parte delle imprese delle istanze sociali ed ambientali nelle loro attività e nell'interazione con gli stakeholder",
+      "Un rating di sostenibilità (Corporate Social Rating) che valuta le performance nell'ottica della triple bottom line"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "L'imprenditoria sociale:",
+    "options": [
+      "È relativa alle imprese non profit, o del terzo settore, che perseguono finalità di tipo non economico",
+      "È volta alla massimizzazione del profitto dell'impresa attraverso iniziative utili sotto il profilo sociale ed ambientale",
+      "È data da iniziative imprenditoriali finalizzate alla creazione congiunta di valore sociale ed economico, attraverso un business model innovativo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "L'integrazione verticale a valle:",
+    "options": [
+      "Fa sì che imprese partner svolgano per conto del produttore le attività di distribuzione e assistenza al cliente",
+      "Allunga la struttura del canale distributivo",
+      "Accorcia la struttura del canale distributivo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Cosa provoca nei clienti l'integrazione verticale a valle di un'impresa?",
+    "options": [
+      "Reazione positiva, meno costi",
+      "Reazione positiva, si afferma il committente dell'impresa",
+      "Reazione negativa, la vedono come una sorta di concorrenza"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Prodotti come zucchero e caffè:",
+    "options": [
+      "Sono delle commodities",
+      "Sono beni complementari",
+      "Sono beni collegati"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "La brand image:",
+    "options": [
+      "È la parte visuale del brand-logo",
+      "È l'immagine della marca così come viene percepita dai consumatori",
+      "È l'immagine con cui l'impresa si propone sul mercato"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Le \"3 I\" del successo di Luxottica sono:",
+    "options": [
+      "Immaginazione, investimenti, internalizzazione",
+      "Innovazione, internazionalizzazione e integrazione",
+      "Innovazione, internazionalizzazione e investimenti"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "La diversificazione può avvenire tramite acquisizioni, alleanze o investimenti diretti. Quest'ultima opzione conviene quando:",
+    "options": [
+      "L'impresa dispone di risorse di front-end (e back-end) facilmente spendibili in nuovi business",
+      "L'impresa ha bisogno di effetti di scala e di un time to market breve",
+      "L'impresa dispone di elevata liquidità"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Lo Strategic Journey di Unilever:",
+    "options": [
+      "Ha portato l'azienda dal modello di business transnazionale a quello globale",
+      "Ha portato l'azienda a diventare una conglomerata con un modello organizzativo centralizzato",
+      "Ha portato l'azienda dal modello globale a quello transnazionale"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Negli ultimi anni la società Enel ha centrato le proprie strategie su:",
+    "options": [
+      "Digitalization",
+      "Customer focus",
+      "Entrambe le precedenti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Se in un settore vi sono elevate economie di scala:",
+    "options": [
+      "La struttura di mercato tende all'oligopolio",
+      "La struttura di mercato tende a frammentarsi",
+      "La struttura di mercato tende al monopolio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Il baricentro strategico:",
+    "options": [
+      "È costituito dal board dei direttori che hanno il compito di definire le strategie dell'impresa",
+      "È costituito dall'insieme di fattori che, nel lungo periodo, ispirano l'approccio al mercato e le dinamiche evolutive dell'impresa",
+      "Nell'ambito della resource-based view, è costituito dalle risorse e dalle competenze strategiche detenute dall'impresa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "La strategia di differenziazione:",
+    "options": [
+      "Si ottiene offrendo prodotti di elevata qualità",
+      "Si basa su una product offering di valore, dalle caratteristiche uniche",
+      "Si persegue garantendo un consumer surplus più elevato rispetto a quello proposto dai competitors"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "La diversificazione correlata si ha quando:",
+    "options": [
+      "L'azienda investe in settori high tech caratterizzati tra loro da una correlazione di tipo tecnologico",
+      "L'azienda entra in nuovi settori caratterizzati da una complementarità con il core business",
+      "L'azienda decide di acquisire uno o più concorrenti in mercati geografici limitrofi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Il Consumer Surplus è:",
+    "options": [
+      "La differenza tra il beneficio percepito dal consumatore e i costi sostenuti dall'impresa",
+      "Un vantaggio competitivo costruito su una combinazione originale di elementi di costo e di differenziazione",
+      "La differenza tra il beneficio percepito dal consumatore e il prezzo pagato"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "L'incumbent è:",
+    "options": [
+      "Un fornitore di risorse essenziali che detiene elevato potere negoziale",
+      "Un concorrente potenziale che può entrare e rivoluzionare un dato settore attraverso innovazioni dirompenti",
+      "Un'impresa consolidata, che opera in un settore da tempo e con una posizione competitiva affermata"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "La legge dell'esperienza afferma:",
+    "options": [
+      "L'efficacia del management aumenta all'aumentare degli anni di presidio della specifica funzione",
+      "Lo svolgimento congiunto di più attività è più efficiente rispetto allo svolgimento delle medesime attività in modo separato",
+      "Il costo unitario di produzione si riduce all'aumentare del volume cumulato di produzione"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Tecniche utilizzate per identificare le fonti di differenziazione:",
+    "options": [
+      "Indagini di mercato e mappatura dei punti di forza e debolezza delle imprese concorrenti",
+      "Ricerche di mercato e corporate communication",
+      "Segmentazione del mercato e analisi della catena di consumo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Il nuovo strategic concept \"Open Power\" di Enel si propone di creare:",
+    "options": [
+      "Valore economico",
+      "Valore condiviso",
+      "Valore contabile"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Tra le fonti di differenziazione troviamo:",
+    "options": [
+      "Caratteristiche del prodotto, servizio, immagine",
+      "Qualità, job to be done, identity",
+      "Affidabilità, performance, merchandising"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quando l'innovazione porta al miglioramento dei prodotti e dei processi produttivi:",
+    "options": [
+      "È incrementale",
+      "È radicale",
+      "È speculare"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Secondo lo schema Canvas, l'innovazione del modello di business può essere realizzata modificando diversi elementi, tra cui:",
+    "options": [
+      "La struttura dei costi",
+      "Il grado di espansione internazionale",
+      "La rischiosità del portafoglio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Le risorse aziendali sono i fattori/beni produttivi dell'azienda, raggruppabili nelle seguenti categorie:",
+    "options": [
+      "Risorse dinamiche, strategiche, organizzative",
+      "Materie prime, semilavorati, impianti, servizi",
+      "Risorse fisiche, risorse finanziarie, risorse umane, risorse immateriali"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Le economie di scopo si verificano:",
+    "options": [
+      "Se l'impresa produce quantità corrispondenti al punto minimo dei costi medi",
+      "Quando l'impresa raggiunge gli obiettivi economici, sociali e ambientali che si era prefissata",
+      "Quando l'impresa ottiene risparmi dalla produzione/commercializzazione congiunta di beni/servizi diversi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "In un settore in cui vi sono esternalità di rete:",
+    "options": [
+      "Normalmente il first mover cattura il vantaggio competitivo e lo mantiene nel lungo periodo",
+      "Lo Stato o la Pubblica Amministrazione applicano tasse/imposte specifiche al fine di correggerne l'effetto",
+      "È conveniente entrare quando i prodotti/servizi sono noti e la base clienti è ampia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "La diversificazione concentrica:",
+    "options": [
+      "Prevede l'ingresso dell'impresa in settori che hanno delle complementarità tecnologiche o commerciali con il business originario",
+      "Riguarda l'entrata in settori che non hanno alcun collegamento con il core business dell'impresa",
+      "Si realizza quando l'impresa sceglie di servire esclusivamente uno specifico segmento di mercato"
+    ],
+    "correctIndex": 0
+  }
+]

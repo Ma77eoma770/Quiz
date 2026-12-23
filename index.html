@@ -367,20 +367,30 @@
             align-items: center;
         }
 
-        .tag-capitoli {
+        .tag-informatica {
+            background-color: #e8f0fe;
+            color: #1967d2;
+            border: 1px solid rgba(25, 103, 210, 0.16);
+        }
+        .tag-economia {
+            background-color: #e0f2f1;
+            color: #00695c;
+            border: 1px solid rgba(0, 105, 92, 0.16);
+        }
+        .tag-capitolo {
             background-color: #fce8e6;
             color: #b3261e;
             border: 1px solid rgba(179, 38, 30, 0.14);
         }
-        .tag-simulazione {
-            background-color: #e8f0fe;
-            color: #1967d2;
-            border: 1px solid rgba(25, 103, 210, 0.14);
+        .tag-blocco {
+            background-color: #f3effc;
+            color: #5e35b1;
+            border: 1px solid rgba(103, 58, 183, 0.18);
         }
-        .tag-strategia {
-            background-color: #e0f2f1;
-            color: #00695c;
-            border: 1px solid rgba(0, 105, 92, 0.16);
+        .tag-ripasso {
+            background-color: #fef7e0;
+            color: #9a5b00;
+            border: 1px solid rgba(154, 91, 0, 0.18);
         }
 
         .dataset-title {
@@ -406,6 +416,208 @@
             width: 13px;
             height: 13px;
             opacity: 0.75;
+        }
+
+        /* Breadcrumb / barra di ritorno per le sottocartelle */
+        .breadcrumb-bar {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            padding: 10px 14px;
+            margin-bottom: 14px;
+            background-color: var(--surface-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-inner);
+            animation: fadeSlideIn 0.2s var(--ease-out);
+        }
+
+        .breadcrumb-bar.visible {
+            display: flex;
+        }
+
+        .breadcrumb-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .back-btn {
+            font-family: "Inter", sans-serif;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            border: 1px solid var(--border-strong);
+            background-color: var(--card-background);
+            color: var(--text-color);
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+        }
+
+        .back-btn:hover {
+            background-color: var(--primary-light);
+            border-color: var(--primary-color);
+            color: var(--primary-color);
+        }
+
+        .back-btn svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        .breadcrumb-path {
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .breadcrumb-path strong {
+            color: var(--text-color);
+        }
+
+        .breadcrumb-count {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--primary-light);
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        /* Card sottocartella materia */
+        .folder-card {
+            background-color: var(--card-background);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-inner);
+            padding: 16px 18px;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            box-shadow: 0 1px 2px rgba(32, 33, 36, 0.03);
+            transition: border-color 0.2s var(--ease-out),
+                        background-color 0.2s var(--ease-out),
+                        transform 0.2s var(--ease-out),
+                        box-shadow 0.2s var(--ease-out);
+        }
+
+        .folder-card:hover {
+            border-color: var(--primary-soft);
+            background-color: #fbf9fe;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(103, 58, 183, 0.1);
+        }
+
+        .folder-card:focus-visible {
+            outline: none;
+            box-shadow: 0 0 0 3px var(--primary-ring);
+        }
+
+        .folder-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .folder-icon-wrap {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background-color: var(--primary-light);
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .folder-icon-wrap svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .folder-arrow {
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            transition: transform 0.2s var(--ease-out), color 0.2s ease;
+        }
+
+        .folder-card:hover .folder-arrow {
+            transform: translateX(3px);
+            color: var(--primary-color);
+        }
+
+        .folder-arrow svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .folder-title {
+            font-family: "Montserrat", sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            margin: 0;
+            color: var(--text-color);
+        }
+
+        .folder-desc {
+            font-size: 0.81rem;
+            color: var(--text-secondary);
+            margin: 0;
+            line-height: 1.4;
+        }
+
+        .folder-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 2px;
+        }
+
+        .folder-pill {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            background-color: var(--surface-subtle);
+            border: 1px solid var(--border-color);
+            padding: 2px 9px;
+            border-radius: 999px;
+        }
+
+        .slider-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .slider-all-btn {
+            font-family: "Inter", sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--primary-light);
+            border: 1px solid rgba(103, 58, 183, 0.25);
+            padding: 3px 10px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .slider-all-btn:hover {
+            background-color: var(--primary-color);
+            color: #ffffff;
         }
 
         .empty-state {
@@ -1296,33 +1508,28 @@
         <!-- 1. Title Card -->
         <header class="section-card title-card">
             <h1>Interactive Quiz App</h1>
-            <p class="subtitle">Mettiti alla prova con i test di studio. Scegli tra lo studio completo per capitoli, la sezione dedicata a Strategia d'Impresa o una simulazione d'esame personalizzata.</p>
+            <p class="subtitle">Scegli l'area di studio tra Informatica ed Economia, naviga tra le materie e personalizza l'ordine di domande e risposte (ordinato o mischiato).</p>
         </header>
 
         <!-- 2. Dataset Selection Card -->
         <section class="section-card selection-card" aria-label="Selezione del quiz">
-            <h2>Scegli la modalità</h2>
+            <h2>Scegli l'area di studio</h2>
 
-            <div class="filter-tabs" role="tablist" aria-label="Categorie di quiz">
-                <button id="tab-capitoli" class="filter-btn active" role="tab" aria-selected="true" onclick="filterCategory('capitoli')">
+            <div class="filter-tabs" role="tablist" aria-label="Aree di studio">
+                <button id="tab-informatica" class="filter-btn active" role="tab" aria-selected="true" onclick="filterArea('informatica')">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                        <line x1="8" y1="21" x2="16" y2="21"/>
+                        <line x1="12" y1="17" x2="12" y2="21"/>
                     </svg>
-                    <span>Studio per Capitolo</span>
+                    <span>Informatica</span>
                 </button>
-                <button id="tab-simulazione" class="filter-btn" role="tab" aria-selected="false" onclick="filterCategory('simulazione')">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-                    </svg>
-                    <span>Simulazione &amp; Test Generali</span>
-                </button>
-                <button id="tab-strategia" class="filter-btn" role="tab" aria-selected="false" onclick="filterCategory('strategia')">
+                <button id="tab-economia" class="filter-btn" role="tab" aria-selected="false" onclick="filterArea('economia')">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M3 3v18h18"/>
                         <path d="m19 9-5 5-4-4-3 3"/>
                     </svg>
-                    <span>Strategia d'Impresa</span>
+                    <span>Economia</span>
                 </button>
             </div>
 
@@ -1333,13 +1540,27 @@
                         <line x1="21" y1="21" x2="16.65" y2="16.65"/>
                     </svg>
                 </span>
-                <input type="text" id="dataset-search" placeholder="Cerca capitolo o materia..." oninput="filterSearch()" aria-label="Cerca capitolo o materia">
+                <input type="text" id="dataset-search" placeholder="Cerca materia, blocco o capitolo..." oninput="filterSearch()" aria-label="Cerca materia, blocco o capitolo">
                 <button type="button" id="search-clear" class="search-clear-btn" onclick="clearSearch()" aria-label="Pulisci ricerca">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <line x1="18" y1="6" x2="6" y2="18"/>
                         <line x1="6" y1="6" x2="18" y2="18"/>
                     </svg>
                 </button>
+            </div>
+
+            <div id="breadcrumb-bar" class="breadcrumb-bar" aria-label="Percorso materia">
+                <div class="breadcrumb-left">
+                    <button type="button" class="back-btn" onclick="closeEconomiaFolder()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="19" y1="12" x2="5" y2="12"/>
+                            <polyline points="12 19 5 12 12 5"/>
+                        </svg>
+                        <span>Tutte le materie</span>
+                    </button>
+                    <span class="breadcrumb-path">Economia / <strong id="breadcrumb-folder-name"></strong></span>
+                </div>
+                <span id="breadcrumb-count" class="breadcrumb-count"></span>
             </div>
 
             <div id="dataset-grid" class="dataset-grid">
@@ -1350,7 +1571,7 @@
         <!-- 3. Configuration & Controller Card -->
         <section class="section-card config-card" id="config-card" aria-label="Configurazione del quiz">
             <div class="selected-dataset-info">
-                <span id="selected-badge" class="category-tag tag-capitoli">Capitolo</span>
+                <span id="selected-badge" class="category-tag tag-informatica">Informatica</span>
                 <h3 id="selected-title">Caricamento in corso...</h3>
             </div>
 
@@ -1359,7 +1580,7 @@
                 <div class="setting-row">
                     <div class="setting-label">
                         <span class="setting-title">Mischia domande</span>
-                        <span class="setting-description">Mescola l'ordine delle domande del quiz</span>
+                        <span class="setting-description" id="desc-shuffle-questions">Attivo: ordine casuale · Disattivo: ordine originale</span>
                     </div>
                     <label class="switch" aria-label="Mischia domande">
                         <input type="checkbox" id="toggle-shuffle-questions" onchange="saveSettings()">
@@ -1369,7 +1590,7 @@
                 <div class="setting-row">
                     <div class="setting-label">
                         <span class="setting-title">Mischia risposte</span>
-                        <span class="setting-description">Mescola l'ordine delle risposte di ogni domanda</span>
+                        <span class="setting-description" id="desc-shuffle-answers">Attivo: opzioni casuali · Disattivo: ordine originale</span>
                     </div>
                     <label class="switch" aria-label="Mischia risposte">
                         <input type="checkbox" id="toggle-shuffle-answers" onchange="saveSettings()">
@@ -1392,7 +1613,10 @@
             <div class="slider-wrapper" id="slider-wrapper">
                 <div class="slider-label-container">
                     <span id="slider-label">Numero di domande: 10</span>
-                    <span id="slider-max-info" class="slider-max-pill">Max: 50</span>
+                    <div class="slider-actions">
+                        <button type="button" id="slider-all-btn" class="slider-all-btn" onclick="selectAllSliderQuestions()">Tutte</button>
+                        <span id="slider-max-info" class="slider-max-pill">Max: 50</span>
+                    </div>
                 </div>
                 <div class="slider-container">
                     <input id="slider" type="range" min="1" max="50" value="10" oninput="updateSliderLabelAndQuestions()" aria-label="Numero di domande" />
@@ -1443,30 +1667,59 @@
     <script type="text/javascript" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <script>
-        // Metadati visivi per ciascuna sezione
+        // Metadati visivi per ciascuna tipologia di quiz
         const CATEGORY_META = {
-            capitoli: { label: "Capitolo", tagClass: "tag-capitoli" },
-            simulazione: { label: "Simulazione", tagClass: "tag-simulazione" },
-            strategia: { label: "Strategia", tagClass: "tag-strategia" }
+            informatica: { label: "Informatica", tagClass: "tag-informatica" },
+            economia: { label: "Economia", tagClass: "tag-economia" },
+            capitolo: { label: "Capitolo", tagClass: "tag-capitolo" },
+            blocco: { label: "Blocco", tagClass: "tag-blocco" },
+            ripasso: { label: "Ripasso", tagClass: "tag-ripasso" }
         };
 
-        // Registro centralizzato dei dataset
-        // Categoria "capitoli" -> mostra tutte le domande (senza slider)
-        // Categoria "simulazione" -> permette di regolare il numero tramite lo slider
-        // Categoria "strategia" -> sezione dedicata a Strategia d'Impresa
-        const DATASETS_REGISTRY = [
-            { id: "economia", title: "Economia Politica", path: "dataset/question.json", category: "simulazione", mode: "slider", count: 71 },
-            { id: "bd1", title: "Basi di Dati 1", path: "dataset/BD1.json", category: "simulazione", mode: "slider", count: 26 },
-            { id: "ium", title: "Interazione Uomo-Macchina (IUM)", path: "dataset/IUM.json", category: "simulazione", mode: "slider", count: 100 },
-            { id: "ium_hard", title: "IUM (Difficile)", path: "dataset/IUMhard.json", category: "simulazione", mode: "slider", count: 131 },
-            { id: "m_generale", title: "Marketing - Generale (Tutti i capitoli)", path: "dataset/Marketing_Generale.json", category: "simulazione", mode: "slider", count: 297 },
-            { id: "sicurezza", title: "Sicurezza Informatica", path: "dataset/Sicurezza.json", category: "simulazione", mode: "slider", count: 62 },
-            { id: "strategia_sim", title: "Strategia d'Impresa - Simulazione", path: "dataset/Strategia_d_Impresa.json", category: "strategia", mode: "slider", count: 173 },
-            { id: "strategia_completo", title: "Strategia d'Impresa - Quiz Completo", path: "dataset/Strategia_d_Impresa.json", category: "strategia", mode: "complete", count: 173 },
-            { id: "strategia_dirette", title: "Strategia d'Impresa - Risposte Dirette (Ripasso)", path: "dataset/Strategia_d_Impresa_Risposte_Dirette.json", category: "strategia", mode: "complete", count: 16 }
+        // Sottocartelle (Materie) della sezione Economia
+        const ECONOMIA_FOLDERS = [
+            {
+                id: "economia_politica",
+                title: "Economia Politica",
+                description: "Quiz completi e simulazioni di Economia Politica (modelli IS/LM, politiche fiscali e monetarie)."
+            },
+            {
+                id: "marketing",
+                title: "Marketing",
+                description: "Test generale su tutto il programma e quiz dedicati ai singoli capitoli da 1 a 23."
+            },
+            {
+                id: "strategia_d_impresa",
+                title: "Strategia d'Impresa",
+                description: "Primo blocco (1–164) in 4 mini-blocchi da 41, secondo blocco one-shot (165–173), risposte dirette e simulazione."
+            }
         ];
 
-        // Aggiungiamo i capitoli di Marketing (1 a 23) come categoria "capitoli" con modalità "complete" (senza slider)
+        // Registro centralizzato dei dataset
+        const DATASETS_REGISTRY = [
+            // === INFORMATICA ===
+            { id: "bd1", title: "Basi di Dati 1", path: "dataset/informatica/BD1.json", area: "informatica", tag: "informatica", mode: "slider", count: 26 },
+            { id: "ium", title: "Interazione Uomo-Macchina (IUM)", path: "dataset/informatica/IUM.json", area: "informatica", tag: "informatica", mode: "slider", count: 100 },
+            { id: "ium_hard", title: "IUM (Difficile)", path: "dataset/informatica/IUMhard.json", area: "informatica", tag: "informatica", mode: "slider", count: 131 },
+            { id: "sicurezza", title: "Sicurezza Informatica", path: "dataset/informatica/Sicurezza.json", area: "informatica", tag: "informatica", mode: "slider", count: 62 },
+
+            // === ECONOMIA -> ECONOMIA POLITICA ===
+            { id: "economia_politica", title: "Economia Politica — Quiz Completo", path: "dataset/economia/economia_politica/Economia_Politica.json", area: "economia", folder: "economia_politica", tag: "economia", mode: "slider", count: 71 },
+
+            // === ECONOMIA -> STRATEGIA D'IMPRESA ===
+            { id: "strategia_b1", title: "Blocco 1 · Mini-Blocco 1 (1–41)", path: "dataset/economia/strategia_d_impresa/Strategia_Blocco_1_1-41.json", area: "economia", folder: "strategia_d_impresa", tag: "blocco", mode: "complete", count: 41 },
+            { id: "strategia_b2", title: "Blocco 1 · Mini-Blocco 2 (42–82)", path: "dataset/economia/strategia_d_impresa/Strategia_Blocco_2_42-82.json", area: "economia", folder: "strategia_d_impresa", tag: "blocco", mode: "complete", count: 41 },
+            { id: "strategia_b3", title: "Blocco 1 · Mini-Blocco 3 (83–123)", path: "dataset/economia/strategia_d_impresa/Strategia_Blocco_3_83-123.json", area: "economia", folder: "strategia_d_impresa", tag: "blocco", mode: "complete", count: 41 },
+            { id: "strategia_b4", title: "Blocco 1 · Mini-Blocco 4 (124–164)", path: "dataset/economia/strategia_d_impresa/Strategia_Blocco_4_124-164.json", area: "economia", folder: "strategia_d_impresa", tag: "blocco", mode: "complete", count: 41 },
+            { id: "strategia_b5_oneshot", title: "Blocco 2 · One-Shot (165–173)", path: "dataset/economia/strategia_d_impresa/Strategia_Blocco_5_OneShot_165-173.json", area: "economia", folder: "strategia_d_impresa", tag: "blocco", mode: "complete", count: 9 },
+            { id: "strategia_dirette", title: "Blocco 3 · Risposte Dirette (Ripasso)", path: "dataset/economia/strategia_d_impresa/Strategia_d_Impresa_Risposte_Dirette.json", area: "economia", folder: "strategia_d_impresa", tag: "ripasso", mode: "complete", count: 16 },
+            { id: "strategia_sim", title: "Simulazione Generale (Tutte 1–173)", path: "dataset/economia/strategia_d_impresa/Strategia_d_Impresa.json", area: "economia", folder: "strategia_d_impresa", tag: "economia", mode: "slider", count: 173 },
+
+            // === ECONOMIA -> MARKETING ===
+            { id: "m_generale", title: "Marketing — Generale (Tutti i capitoli)", path: "dataset/economia/marketing/Marketing_Generale.json", area: "economia", folder: "marketing", tag: "economia", mode: "slider", count: 297 }
+        ];
+
+        // Capitoli di Marketing (1 a 23) dentro la sottocartella "marketing"
         const marketingCounts = {
             1: 17, 2: 17, 3: 24, 4: 15, 5: 15, 6: 15, 7: 11, 8: 10, 9: 15, 10: 15,
             11: 10, 12: 9, 13: 12, 14: 13, 15: 12, 16: 10, 17: 7, 18: 10, 19: 10,
@@ -1476,17 +1729,20 @@
         for (let i = 1; i <= 23; i++) {
             DATASETS_REGISTRY.push({
                 id: `m_cap_${i}`,
-                title: `Marketing - Capitolo ${i}`,
-                path: `dataset/Marketing_Capitolo_${i}.json`,
-                category: "capitoli",
+                title: `Marketing — Capitolo ${i}`,
+                path: `dataset/economia/marketing/Marketing_Capitolo_${i}.json`,
+                area: "economia",
+                folder: "marketing",
+                tag: "capitolo",
                 mode: "complete",
                 count: marketingCounts[i]
             });
         }
 
-        // Categoria attiva di default: capitoli (Marketing Capitolo 1-23)
-        let activeCategory = "capitoli";
-        let currentDataset = DATASETS_REGISTRY.find(ds => ds.category === activeCategory);
+        // Stato navigazione: area ("informatica" | "economia") e sottocartella Economia attiva (null = vista materie)
+        let activeArea = "informatica";
+        let activeEconomiaFolder = null;
+        let currentDataset = DATASETS_REGISTRY.find(ds => ds.area === "informatica");
 
         let allQuestions = [];
         let questions = [];
@@ -1508,6 +1764,9 @@
         const completeModeText = document.getElementById("complete-mode-text");
         const searchInput = document.getElementById("dataset-search");
         const searchClearBtn = document.getElementById("search-clear");
+        const breadcrumbBar = document.getElementById("breadcrumb-bar");
+        const breadcrumbFolderName = document.getElementById("breadcrumb-folder-name");
+        const breadcrumbCount = document.getElementById("breadcrumb-count");
         const progressText = document.getElementById("progress-text");
         const progressFill = document.getElementById("progress-fill");
 
@@ -1555,7 +1814,43 @@
             progressFill.style.width = `${pct}%`;
         }
 
-        // Inizializza la griglia delle card
+        // Crea una card quiz riutilizzabile
+        function createDatasetCard(ds) {
+            const isSelected = currentDataset && ds.id === currentDataset.id;
+            const meta = CATEGORY_META[ds.tag] || CATEGORY_META[ds.area] || { label: ds.area, tagClass: "tag-informatica" };
+
+            const card = document.createElement("div");
+            card.className = `dataset-card${isSelected ? " selected" : ""}`;
+            card.setAttribute("role", "button");
+            card.setAttribute("tabindex", "0");
+            card.setAttribute("aria-pressed", isSelected ? "true" : "false");
+            card.onclick = () => selectDataset(ds.id);
+            card.onkeydown = (e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    selectDataset(ds.id);
+                }
+            };
+
+            card.innerHTML = `
+                <div class="dataset-card-header">
+                    <span class="category-tag ${meta.tagClass}">${escapeHtml(meta.label)}</span>
+                    <div class="dataset-info">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                        </svg>
+                        <span>${ds.count} domande</span>
+                    </div>
+                </div>
+                <h4 class="dataset-title">${escapeHtml(ds.title)}</h4>
+            `;
+            return card;
+        }
+
+        // Renderizza la vista corrente (Informatica, sottocartelle Economia o quiz nella materia)
         function renderDatasetGrid() {
             const grid = document.getElementById("dataset-grid");
             grid.innerHTML = "";
@@ -1563,8 +1858,63 @@
             const searchVal = searchInput.value.trim().toLowerCase();
             searchClearBtn.classList.toggle("visible", searchVal.length > 0);
 
+            // Gestione breadcrumb per sottocartelle di Economia
+            if (activeArea === "economia" && activeEconomiaFolder) {
+                const folderObj = ECONOMIA_FOLDERS.find(f => f.id === activeEconomiaFolder);
+                const folderDatasets = DATASETS_REGISTRY.filter(ds => ds.area === "economia" && ds.folder === activeEconomiaFolder);
+                breadcrumbBar.classList.add("visible");
+                breadcrumbFolderName.textContent = folderObj ? folderObj.title : activeEconomiaFolder;
+                breadcrumbCount.textContent = `${folderDatasets.length} quiz`;
+            } else {
+                breadcrumbBar.classList.remove("visible");
+            }
+
+            // Se siamo in Economia alla radice delle materie e non c'è ricerca attiva: mostra le cartelle delle materie
+            if (activeArea === "economia" && !activeEconomiaFolder && !searchVal) {
+                ECONOMIA_FOLDERS.forEach(folder => {
+                    const folderItems = DATASETS_REGISTRY.filter(ds => ds.area === "economia" && ds.folder === folder.id);
+                    const quizCount = folderItems.length;
+
+                    const card = document.createElement("div");
+                    card.className = "folder-card";
+                    card.setAttribute("role", "button");
+                    card.setAttribute("tabindex", "0");
+                    card.onclick = () => openEconomiaFolder(folder.id);
+                    card.onkeydown = (e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            openEconomiaFolder(folder.id);
+                        }
+                    };
+
+                    card.innerHTML = `
+                        <div class="folder-card-top">
+                            <div class="folder-icon-wrap" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                                </svg>
+                            </div>
+                            <span class="folder-arrow" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
+                            </span>
+                        </div>
+                        <h4 class="folder-title">${escapeHtml(folder.title)}</h4>
+                        <p class="folder-desc">${escapeHtml(folder.description)}</p>
+                        <div class="folder-meta">
+                            <span class="folder-pill">${quizCount} ${quizCount === 1 ? "quiz" : "quiz disponibili"}</span>
+                        </div>
+                    `;
+                    grid.appendChild(card);
+                });
+                return;
+            }
+
+            // Altrimenti mostra i quiz filtrati per area / sottocartella / ricerca
             const filtered = DATASETS_REGISTRY.filter(ds => {
-                if (ds.category !== activeCategory) return false;
+                if (ds.area !== activeArea) return false;
+                if (activeArea === "economia" && activeEconomiaFolder && ds.folder !== activeEconomiaFolder) return false;
                 if (searchVal && !ds.title.toLowerCase().includes(searchVal)) return false;
                 return true;
             });
@@ -1580,64 +1930,53 @@
             }
 
             filtered.forEach(ds => {
-                const isSelected = currentDataset && ds.id === currentDataset.id;
-                const meta = CATEGORY_META[ds.category] || { label: ds.category, tagClass: "tag-simulazione" };
-
-                const card = document.createElement("div");
-                card.className = `dataset-card${isSelected ? " selected" : ""}`;
-                card.setAttribute("role", "button");
-                card.setAttribute("tabindex", "0");
-                card.setAttribute("aria-pressed", isSelected ? "true" : "false");
-                card.onclick = () => selectDataset(ds.id);
-                card.onkeydown = (e) => {
-                    if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        selectDataset(ds.id);
-                    }
-                };
-
-                card.innerHTML = `
-                    <div class="dataset-card-header">
-                        <span class="category-tag ${meta.tagClass}">${escapeHtml(meta.label)}</span>
-                        <div class="dataset-info">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                                <polyline points="14 2 14 8 20 8"/>
-                                <line x1="16" y1="13" x2="8" y2="13"/>
-                                <line x1="16" y1="17" x2="8" y2="17"/>
-                            </svg>
-                            <span>${ds.count} domande</span>
-                        </div>
-                    </div>
-                    <h4 class="dataset-title">${escapeHtml(ds.title)}</h4>
-                `;
-
-                grid.appendChild(card);
+                grid.appendChild(createDatasetCard(ds));
             });
         }
 
-        // Filtra i dataset per categoria (tab)
-        function filterCategory(category) {
-            activeCategory = category;
+        // Cambia area principale (Informatica / Economia)
+        function filterArea(area) {
+            activeArea = area;
+            activeEconomiaFolder = null;
+            searchInput.value = "";
 
-            // Aggiorna classi attive e aria-selected sui tab dei filtri
             document.querySelectorAll(".filter-btn").forEach(btn => {
                 btn.classList.remove("active");
                 btn.setAttribute("aria-selected", "false");
             });
-            const activeTab = document.getElementById(`tab-${category}`);
+            const activeTab = document.getElementById(`tab-${area}`);
             if (activeTab) {
                 activeTab.classList.add("active");
                 activeTab.setAttribute("aria-selected", "true");
             }
 
-            // Trova il primo dataset disponibile nella categoria per autoselezionarlo
-            const firstInCat = DATASETS_REGISTRY.find(ds => ds.category === activeCategory);
-            if (firstInCat) {
-                selectDataset(firstInCat.id);
+            if (area === "informatica") {
+                const firstInfo = DATASETS_REGISTRY.find(ds => ds.area === "informatica");
+                if (firstInfo) {
+                    selectDataset(firstInfo.id);
+                    return;
+                }
+            }
+            renderDatasetGrid();
+        }
+
+        // Apre una sottocartella (materia) di Economia
+        function openEconomiaFolder(folderId) {
+            activeEconomiaFolder = folderId;
+            searchInput.value = "";
+            const firstInFolder = DATASETS_REGISTRY.find(ds => ds.area === "economia" && ds.folder === folderId);
+            if (firstInFolder) {
+                selectDataset(firstInFolder.id);
             } else {
                 renderDatasetGrid();
             }
+        }
+
+        // Torna all'elenco delle materie di Economia
+        function closeEconomiaFolder() {
+            activeEconomiaFolder = null;
+            searchInput.value = "";
+            renderDatasetGrid();
         }
 
         // Filtra i dataset in tempo reale tramite ricerca testuale
@@ -1652,9 +1991,16 @@
             searchInput.focus();
         }
 
+        // Imposta lo slider al massimo (tutte le domande)
+        function selectAllSliderQuestions() {
+            if (!currentDataset || currentDataset.mode !== "slider") return;
+            slider.value = currentDataset.count;
+            updateSliderLabelAndQuestions();
+        }
+
         // Aggiorna i controlli di modalità (slider vs studio completo) per il dataset attivo
         function applyDatasetModeUI() {
-            const meta = CATEGORY_META[currentDataset.category] || { label: currentDataset.category, tagClass: "tag-simulazione" };
+            const meta = CATEGORY_META[currentDataset.tag] || CATEGORY_META[currentDataset.area] || { label: currentDataset.area, tagClass: "tag-informatica" };
             const badge = document.getElementById("selected-badge");
             badge.className = `category-tag ${meta.tagClass}`;
             badge.textContent = meta.label;
@@ -1665,7 +2011,7 @@
                 completeModeInfo.style.display = "flex";
                 completeModeText.textContent = currentDataset.id === "strategia_dirette"
                     ? `Modalità ripasso attivo: vengono mostrate tutte le ${currentDataset.count} domande a risposta diretta. Clicca su ciascuna scheda per rivelare la risposta.`
-                    : `Studio completo: verranno visualizzate tutte le ${currentDataset.count} domande del quiz.`;
+                    : `Blocco completo: verranno visualizzate tutte le ${currentDataset.count} domande (puoi scegliere ordine originale o mischiato qui sopra).`;
                 numQuestions = currentDataset.count;
             } else {
                 sliderWrapper.style.display = "flex";
@@ -1673,6 +2019,8 @@
 
                 slider.max = currentDataset.count;
                 sliderMaxInfo.textContent = `Max: ${currentDataset.count}`;
+                const allBtn = document.getElementById("slider-all-btn");
+                if (allBtn) allBtn.textContent = `Tutte (${currentDataset.count})`;
 
                 const defaultVal = Math.min(10, currentDataset.count);
                 slider.value = defaultVal;
@@ -2190,7 +2538,7 @@
         // Avvio all'apertura della pagina
         window.onload = () => {
             loadSettings();
-            filterCategory("capitoli");
+            filterArea("informatica");
         };
     </script>
 </body>
